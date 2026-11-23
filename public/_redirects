@@ -1,0 +1,15 @@
+# AIRO Pharmacy Edge Redirects on Cloudflare Pages
+/services               /how-it-works           301
+/services/compounding   /how-it-works#compounding 301
+/services/transfer      /how-it-works#transfer  301
+/services/delivery      /how-it-works#delivery  301
+/services/medication-sync /how-it-works#sync    301
+/contact                /about#location-hours   301
+/hours                  /about#location-hours   301
+/location               /about#location-hours   301
+/team                   /about                  301
+/faq                    /how-it-works#faqs      301
+/compounding            /how-it-works#compounding 301
+/transfer               /how-it-works#transfer  301
+/delivery               /how-it-works#delivery  301
+/medsync                /how-it-works#sync      301
