@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --seed-red: #D2202A;
+  --seed-red-dark: #A61922;
+  --seed-red-light: #FDF2F2;
+  --seed-text-primary: #222222;
+  --seed-text-brand: #D2202A;
+  --seed-text-secondary: #555555;
+  --seed-text-muted: #7C7C7C;
+  --seed-surface-base: #FFFFFF;
+  --seed-surface-strong: #F8F6F2;
+  --seed-surface-subtle: #F3EFEA;
+  --seed-surface-tint: #FDF2F2;
+  --seed-surface-dark: #222222;
+  --seed-border-subtle: rgba(210, 32, 42, 0.12);
+  --seed-border-medium: #EAE6DF;
+  --seed-border-strong: #D2202A;
+  --foothills-surface: #F8F6F2;
+  --foothills-card: #FFFFFF;
+  --foothills-dark: #222222;
+  --foothills-muted: #7C7C7C;
+}
+
+@layer base {
+  html {
+    font-family: 'Urbanist', system-ui, sans-serif;
+    color: var(--seed-text-primary);
+    background-color: var(--seed-surface-strong);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Urbanist', system-ui, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--seed-text-primary);
+    background-color: var(--seed-surface-strong);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.15;
+  }
+
+  /* High contrast accessible focus indicator */
+  :focus-visible {
+    outline: 3px solid var(--seed-red) !important;
+    outline-offset: 2px !important;
+  }
+}
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 16px;
+  background: var(--seed-red);
+  color: #FFFFFF;
+  padding: 8px 16px;
+  z-index: 100;
+  transition: top 0.2s;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
