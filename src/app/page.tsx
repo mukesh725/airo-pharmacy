@@ -64,9 +64,9 @@ export default function HomePage() {
   return (
     <div className="flex flex-col bg-[#FAF7F2] text-[#1A1715]">
       {/* =========================================================================
-          1. HERO SECTION (Full-Bleed Pharmacist Hero with 2000px Max-Width Content)
+          1. HERO SECTION (Fixed Viewport Height & UX Scaled Typography)
           ========================================================================= */}
-      <section className="relative w-full overflow-hidden min-h-[640px] sm:min-h-[720px] lg:min-h-[820px] flex items-center border-b border-[#EAE6DF] bg-[#FAF7F2]">
+      <section className="relative w-full overflow-hidden min-h-[100svh] lg:min-h-[min(100svh,960px)] flex items-center border-b border-[#EAE6DF] bg-[#FAF7F2]">
         {/* Full-width Background Image with 30% White Overlay */}
         <div className="absolute inset-0 z-0">
           <Image
@@ -74,42 +74,46 @@ export default function HomePage() {
             alt="AIRO Pharmacy licensed clinical pharmacist in Charleston consultation suite"
             fill
             priority
-            className="object-cover object-[75%_20%] sm:object-[80%_20%] lg:object-[85%_20%]"
+            className="object-cover object-[75%_20%] sm:object-[80%_20%] lg:object-[84%_25%]"
           />
           {/* 30% White Overlay across the hero section */}
           <div
             className="absolute inset-0 bg-white/30 pointer-events-none z-[1]"
             style={{ backgroundColor: 'rgba(255, 255, 255, 0.3)' }}
           />
+          {/* Legibility gradient scrim behind text for WCAG 2.2 AA contrast */}
+          <div
+            className="absolute inset-0 bg-white/40 sm:bg-transparent sm:bg-gradient-to-r sm:from-white/80 sm:via-white/40 sm:to-transparent pointer-events-none z-[1]"
+          />
         </div>
 
-        {/* Content Container (2000px Max-Width with Original Brand Copy) */}
-        <div className="relative z-10 w-full max-w-[2000px] mx-auto px-6 sm:px-10 lg:px-16 pt-28 sm:pt-36 pb-16 sm:pb-24">
-          <div className="max-w-2xl lg:max-w-3xl">
-            {/* Tag */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#EAE6DF] bg-white/95 backdrop-blur-md px-4 py-1.5 text-[12px] font-bold tracking-wider uppercase text-seed-red shadow-xs mb-6 w-fit">
+        {/* Content Container (2000px Max-Width aligned with Header) */}
+        <div className="relative z-10 w-full max-w-[2000px] mx-auto px-6 sm:px-10 lg:px-16 pt-28 sm:pt-32 lg:pt-28 pb-10 sm:pb-12">
+          <div className="w-full max-w-xl lg:max-w-[620px] xl:max-w-[660px]">
+            {/* Tag / Eyebrow */}
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#EAE6DF] bg-white/95 backdrop-blur-sm px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red shadow-sm mb-3.5 sm:mb-4 w-fit">
               Independent pharmacy in West Ashley
             </div>
 
-            {/* Headline */}
-            <h1 className="font-sans text-[40px] sm:text-[58px] lg:text-[70px] font-bold tracking-tight text-[#1A1715] leading-[1.08] mb-6">
+            {/* Headline with UX-balanced scale */}
+            <h1 className="font-sans text-[34px] sm:text-[44px] lg:text-[48px] xl:text-[54px] font-bold tracking-tight text-[#1A1715] leading-[1.12] mb-3.5 sm:mb-4">
               Your prescriptions, <br className="hidden sm:inline" />
               <span className="text-seed-red font-normal italic font-serif">looked after by a pharmacist</span> <br className="hidden sm:inline" />
               who answers the phone.
             </h1>
 
-            {/* Description */}
-            <p className="font-sans text-[18px] sm:text-[21px] text-[#3A3530] leading-relaxed mb-8 max-w-2xl font-normal">
+            {/* Subhead with optimal reading line-length */}
+            <p className="font-sans text-[15px] sm:text-[16px] lg:text-[17px] text-[#333333] leading-relaxed mb-6 sm:mb-7 font-normal">
               Airo is an independent pharmacy in West Ashley. We sort out insurance problems, line up your refills, deliver to your door and make custom medicines in our own lab.
             </p>
 
             {/* Action Buttons */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-8">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 mb-5 sm:mb-6">
               <a href={tokens.brand.phoneHref} className="inline-flex">
                 <Button
                   variant="primary"
-                  size="lg"
-                  className="w-full sm:w-auto gap-2.5 text-[15px] font-semibold rounded-full px-8 py-4 shadow-lg bg-seed-red text-white hover:bg-seed-red-dark group border border-seed-red"
+                  size="md"
+                  className="w-full sm:w-auto whitespace-nowrap gap-2.5 text-[14px] sm:text-[15px] font-semibold rounded-full px-7 py-3.5 shadow-md bg-seed-red text-white hover:bg-seed-red-dark group border border-seed-red"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   <span>Call to switch: (843) 640-3036</span>
@@ -120,8 +124,8 @@ export default function HomePage() {
               <Link href="/how-it-works" className="inline-flex">
                 <Button
                   variant="outline"
-                  size="lg"
-                  className="w-full sm:w-auto gap-2 text-[15px] font-semibold rounded-full px-7 py-4 bg-white/95 text-[#1A1715] hover:bg-white border-[#EAE6DF] shadow-xs"
+                  size="md"
+                  className="w-full sm:w-auto whitespace-nowrap gap-2 text-[14px] sm:text-[15px] font-semibold rounded-full px-6 py-3.5 bg-white/95 text-[#1A1715] hover:text-seed-red hover:bg-white hover:border-seed-red active:bg-[#FAF7F2] border-[#EAE6DF] shadow-sm"
                 >
                   <span>See how switching works</span>
                   <ArrowUpRight className="h-4 w-4 text-seed-red" aria-hidden="true" />
@@ -129,18 +133,18 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {/* Reassurance Pills */}
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] sm:text-[14px] text-[#4A4540] font-medium">
-              <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur-xs px-3 py-1 rounded-full border border-[#EAE6DF]/70">
-                <CheckCircle2 className="h-4 w-4 text-seed-red" aria-hidden="true" />
+            {/* Reassurance Badges */}
+            <div className="flex flex-wrap items-center gap-2 sm:gap-2.5 text-[12px] sm:text-[13px] text-[#3A3530] font-medium">
+              <span className="inline-flex items-center gap-1.5 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full border border-[#EAE6DF] shadow-sm">
+                <CheckCircle2 className="h-3.5 w-3.5 text-seed-red shrink-0" aria-hidden="true" />
                 A pharmacist answers
               </span>
-              <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur-xs px-3 py-1 rounded-full border border-[#EAE6DF]/70">
-                <CheckCircle2 className="h-4 w-4 text-seed-red" aria-hidden="true" />
+              <span className="inline-flex items-center gap-1.5 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full border border-[#EAE6DF] shadow-sm">
+                <CheckCircle2 className="h-3.5 w-3.5 text-seed-red shrink-0" aria-hidden="true" />
                 Switch in one call
               </span>
-              <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur-xs px-3 py-1 rounded-full border border-[#EAE6DF]/70">
-                <CheckCircle2 className="h-4 w-4 text-seed-red" aria-hidden="true" />
+              <span className="inline-flex items-center gap-1.5 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full border border-[#EAE6DF] shadow-sm">
+                <CheckCircle2 className="h-3.5 w-3.5 text-seed-red shrink-0" aria-hidden="true" />
                 Open through lunch
               </span>
             </div>

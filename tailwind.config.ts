@@ -138,10 +138,15 @@ const config: Config = {
         'seed-md': '9999px',
       },
       boxShadow: {
+        '2xs': '0 1px 2px 0 rgba(0, 0, 0, 0.04)',
+        'xs': '0 1px 3px 0 rgba(0, 0, 0, 0.06)',
         'foothills-card': '0 2px 12px rgba(0, 0, 0, 0.04)',
         'foothills-card-hover': '0 8px 24px rgba(0, 0, 0, 0.08)',
         'foothills-float': '0 4px 16px rgba(0, 0, 0, 0.06)',
         'foothills-button': '0 2px 6px rgba(210, 32, 42, 0.2)',
+      },
+      backdropBlur: {
+        'xs': '2px',
       },
       transitionDuration: {
         'seed-instant': '200ms',
