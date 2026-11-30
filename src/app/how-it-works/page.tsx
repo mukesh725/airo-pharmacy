@@ -655,8 +655,8 @@ export default function HowItWorksPage() {
           <div className="relative overflow-hidden rounded-[36px] bg-[#1A1A1A] text-white min-h-[460px] flex items-center justify-center p-6 sm:p-12 lg:p-16">
             <div className="absolute inset-0 z-0">
               <Image
-                src="/images/charleston-roots.jpg"
-                alt="Charleston Lowcountry scenery"
+                src="/images/airo-pharmacy-storefront-landscape.jpg"
+                alt="AIRO Pharmacy facility and storefront in Charleston, SC"
                 fill
                 priority
                 className="object-cover object-center filter brightness-[0.45] contrast-[1.05]"

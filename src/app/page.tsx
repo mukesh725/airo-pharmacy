@@ -512,8 +512,8 @@ export default function HomePage() {
             <div className="lg:col-span-6 relative">
               <div className="relative aspect-[4/3] w-full rounded-[32px] overflow-hidden border border-[#EAE6DF] shadow-md bg-[#FAF7F2]">
                 <Image
-                  src="/images/charleston-roots.jpg"
-                  alt="Charleston Lowcountry scenery representing community pharmacy care"
+                  src="/images/airo-pharmacy-interior-counter.jpg"
+                  alt="AIRO Pharmacy consultation, pickup, and drop-off counter in Charleston, SC"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
@@ -878,20 +878,20 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Box 2: Visual Packaging */}
+            {/* Box 2: Facility Visual */}
             <div className="relative rounded-[28px] overflow-hidden border border-[#EAE6DF] shadow-2xs min-h-[260px]">
               <Image
-                src="/images/delivery-care.jpg"
-                alt="Tamper-evident courier packaging for Charleston medication delivery"
+                src="/images/airo-pharmacy-storefront-entrance.jpg"
+                alt="AIRO Pharmacy Suite 215 entrance at 1027 Physicians Dr, Charleston, SC"
                 fill
                 sizes="(max-width: 768px) 100vw, 25vw"
                 loading="eager"
-                className="object-cover"
+                className="object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Local Delivery</p>
-                <p className="text-[15px] font-bold text-white mt-0.5">Tamper-evident packaging</p>
-                <p className="text-[12px] text-white/80 mt-1">Temperature-monitored delivery</p>
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Suite 215</p>
+                <p className="text-[15px] font-bold text-white mt-0.5">1027 Physicians Dr</p>
+                <p className="text-[12px] text-white/80 mt-1">Ground-floor access • Charleston</p>
               </div>
             </div>
 
@@ -987,8 +987,8 @@ export default function HomePage() {
           <div className="relative overflow-hidden rounded-[36px] bg-[#1A1715] text-white min-h-[440px] flex items-center justify-center p-6 sm:p-12 lg:p-16">
             <div className="absolute inset-0 z-0">
               <Image
-                src="/images/charleston-roots.jpg"
-                alt="Charleston Lowcountry roots representing Airo Pharmacy care"
+                src="/images/airo-pharmacy-storefront-landscape.jpg"
+                alt="AIRO Pharmacy facility and storefront at 1027 Physicians Dr, Suite 215, Charleston, SC"
                 fill
                 priority
                 className="object-cover object-center filter brightness-[0.42] contrast-[1.08]"

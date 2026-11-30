@@ -64,8 +64,8 @@ export default function AboutPage() {
             <div className="relative overflow-hidden rounded-2xl border border-[#EAE6DF] bg-[#F8F6F2] shadow-sm">
               <div className="aspect-[4/3] w-full overflow-hidden">
                 <Image
-                  src="/images/pharmacist-counseling.jpg"
-                  alt="Compassionate pharmacist in consultation at AIRO Pharmacy in Charleston"
+                  src="/images/airo-pharmacy-interior-counter.jpg"
+                  alt="AIRO Pharmacy consultation and dispensing counter in Charleston, SC"
                   width={600}
                   height={450}
                   priority
@@ -131,8 +131,8 @@ export default function AboutPage() {
           <div className="relative overflow-hidden rounded-2xl border border-[#EAE6DF] bg-[#F8F6F2] shadow-sm">
             <div className="aspect-[21/9] w-full overflow-hidden">
               <Image
-                src="/images/charleston-roots.jpg"
-                alt="Charleston Lowcountry architecture representing AIRO Pharmacy local community roots"
+                src="/images/airo-pharmacy-storefront-landscape.jpg"
+                alt="AIRO Pharmacy storefront and covered entrance at 1027 Physicians Dr, Suite 215, Charleston, SC"
                 width={1200}
                 height={514}
                 className="h-full w-full object-cover"

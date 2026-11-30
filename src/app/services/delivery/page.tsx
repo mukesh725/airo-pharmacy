@@ -33,8 +33,8 @@ export default function DeliveryPage() {
           {/* Delivery Care Showcase Photo */}
           <div className="relative mx-auto mt-seed-32 max-w-4xl overflow-hidden rounded-[24px] sm:rounded-[32px] border border-[#EAE6DF] bg-[#F8F6F2] shadow-sm">
             <Image
-              src="/images/delivery-care.jpg"
-              alt="AIRO Pharmacy prescription care packaging and amber glass medicine bottles"
+              src="/images/airo-pharmacy-storefront-landscape.jpg"
+              alt="AIRO Pharmacy facility and storefront in Charleston, SC"
               width={1200}
               height={550}
               priority
