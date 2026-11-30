@@ -7,22 +7,22 @@ test.describe('AIRO Pharmacy 3-Page Public Storefront E2E Suite', () => {
 
     // Main Hero Heading
     const heading = page.getByRole('heading', { level: 1 });
-    await expect(heading).toContainText(/Built Around You/i);
+    await expect(heading).toContainText(/answers the phone/i);
 
-    // Navigation links in desktop header: Home, How It Works, About Us (visible at top in hero)
+    // Navigation links in desktop header: How switching works, Services, About us (visible at top in hero)
     const nav = page.getByRole('navigation', { name: /main navigation/i });
-    await expect(nav.getByRole('link', { name: 'Home' })).toBeVisible();
-    await expect(nav.getByRole('link', { name: 'How It Works' })).toBeVisible();
-    await expect(nav.getByRole('link', { name: 'About Us' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'How switching works' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'Services' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'About us' })).toBeVisible();
 
     // Scroll down to verify sticky header stays visible and transitions
     await page.evaluate(() => window.scrollTo(0, 200));
-    await expect(nav.getByRole('link', { name: 'Home' })).toBeVisible();
-    await expect(nav.getByRole('link', { name: 'How It Works' })).toBeVisible();
-    await expect(nav.getByRole('link', { name: 'About Us' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'How switching works' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'Services' })).toBeVisible();
+    await expect(nav.getByRole('link', { name: 'About us' })).toBeVisible();
 
     // Check direct phone link
-    const phoneLink = page.getByRole('link', { name: /Call AIRO Pharmacy at/i }).first();
+    const phoneLink = page.getByRole('link', { name: /call a pharmacist/i }).first();
     await expect(phoneLink).toHaveAttribute('href', 'tel:+18436403036');
 
     // Strict non-PHI constraint: Zero form inputs

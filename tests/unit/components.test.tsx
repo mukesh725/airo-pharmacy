@@ -56,8 +56,8 @@ describe('Header Component', () => {
   it('renders brand wordmark and 3 primary core navigation links', () => {
     render(<Header />);
     expect(screen.getByLabelText('AIRO Pharmacy - Home')).toBeDefined();
-    expect(screen.getByRole('link', { name: /^home$/i })).toBeDefined();
-    expect(screen.getByRole('link', { name: /how it works/i })).toBeDefined();
+    expect(screen.getByRole('link', { name: /how switching works/i })).toBeDefined();
+    expect(screen.getByRole('link', { name: /services/i })).toBeDefined();
     expect(screen.getByRole('link', { name: /about us/i })).toBeDefined();
   });
 
@@ -72,7 +72,7 @@ describe('Header Component', () => {
 describe('Footer Component', () => {
   it('renders emergency banner and HIPAA compliance reassurance', () => {
     render(<Footer />);
-    expect(screen.getByText(/medical emergency:/i)).toBeDefined();
+    expect(screen.getByText(/in a medical emergency, call/i)).toBeDefined();
     expect(screen.getByText(/zero phi collection:/i)).toBeDefined();
     expect(screen.getByRole('link', { name: /how it works/i })).toBeDefined();
     expect(screen.getByRole('link', { name: /about us & location/i })).toBeDefined();

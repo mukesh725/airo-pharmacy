@@ -11,27 +11,29 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: `${tokens.brand.name} | Independent Community Pharmacy in Charleston, SC`,
-  description: `${tokens.brand.tagline} Personalized medication care, custom compounding, and dedicated clinical support in Charleston, South Carolina.`,
+  title: 'Airo Pharmacy | Independent pharmacy in West Ashley, Charleston',
+  description:
+    'A pharmacist who answers the phone. Prescription transfers in one call, prior authorization help, refill sync with free local delivery, and custom-made medicines in West Ashley.',
   keywords: [
-    'AIRO Pharmacy',
+    'Airo Pharmacy',
     'Charleston Pharmacy',
     'Compounding Pharmacy Charleston',
     'South Carolina Pharmacy',
     'Prescription Transfer',
     'Medication Packaging',
   ],
-  authors: [{ name: tokens.brand.name }],
+  authors: [{ name: 'Airo Pharmacy' }],
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: `${tokens.brand.name} — Charleston Community Pharmacy`,
-    description: tokens.brand.tagline,
+    title: 'Airo Pharmacy | Independent pharmacy in West Ashley, Charleston',
+    description:
+      'A pharmacist who answers the phone. Prescription transfers in one call, prior authorization help, refill sync with free local delivery, and custom-made medicines in West Ashley.',
     type: 'website',
     locale: 'en_US',
-    siteName: tokens.brand.name,
+    siteName: 'Airo Pharmacy',
   },
 };
 

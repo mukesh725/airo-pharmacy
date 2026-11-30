@@ -12,7 +12,7 @@ export function Footer() {
         <div className="mx-auto flex max-w-[1360px] items-center gap-2.5 text-[13px] text-[#555555]">
           <AlertTriangle className="h-4 w-4 shrink-0 text-amber-600" aria-hidden="true" />
           <p>
-            <strong className="text-[#222222]">Medical Emergency:</strong> If you are experiencing a life-threatening medical emergency, call <strong className="text-seed-red">911</strong> immediately. This website is for informational purposes only.
+            In a medical emergency, call <strong className="text-seed-red">911</strong>. This website does not collect health information.
           </p>
         </div>
       </div>
@@ -38,7 +38,7 @@ export function Footer() {
             </p>
             <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[12px] font-semibold text-seed-red border border-[#EAE6DF] shadow-xs">
               <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span>100% Licensed SC Pharmacists</span>
+              <span>Licensed by the South Carolina Board of Pharmacy, permit [number].</span>
             </div>
           </div>
 
@@ -50,14 +50,19 @@ export function Footer() {
             <ul className="mt-4 space-y-3 text-[14px] text-[#444444]">
               <li className="flex items-start gap-2.5">
                 <MapPin className="h-4 w-4 shrink-0 text-seed-red mt-1" aria-hidden="true" />
-                <a
-                  href={tokens.brand.address.mapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-seed-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seed-red"
-                >
-                  {tokens.brand.address.full}
-                </a>
+                <div>
+                  <a
+                    href={tokens.brand.address.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-seed-red transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seed-red"
+                  >
+                    {tokens.brand.address.full}
+                  </a>
+                  <p className="text-[12px] text-[#7C7C7C] mt-0.5">
+                    [Parking and which entrance to use]
+                  </p>
+                </div>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-seed-red" aria-hidden="true" />
@@ -65,8 +70,12 @@ export function Footer() {
                   href={tokens.brand.phoneHref}
                   className="hover:text-seed-red transition-colors font-semibold text-[#222222] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-seed-red"
                 >
-                  {tokens.brand.phone}
+                  Phone: {tokens.brand.phone}
                 </a>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <span className="text-[12px] font-bold text-seed-red uppercase tracking-wider w-4 text-center">F</span>
+                <span className="text-[#444444]">Fax: (843) 459-7766</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-seed-red" aria-hidden="true" />
@@ -80,7 +89,7 @@ export function Footer() {
             </ul>
 
             <div className="mt-5 rounded-2xl bg-white p-3.5 border border-[#EAE6DF] text-[12px] text-[#555555]">
-              <p className="font-bold text-[#222222] mb-1">Hours of Operation:</p>
+              <p className="font-bold text-[#222222] mb-1">Hours:</p>
               <p>Mon–Fri: 9:00 AM – 6:00 PM</p>
               <p>Sat: 9:00 AM – 3:00 PM</p>
               <p className="text-seed-red font-medium">Sun: Closed</p>
@@ -174,7 +183,7 @@ export function Footer() {
 
         {/* Bottom copyright line */}
         <div className="mt-12 pt-6 border-t border-[#EAE6DF] flex flex-col sm:flex-row items-center justify-between text-[13px] text-[#7C7C7C] gap-4">
-          <p>© {new Date().getFullYear()} AIRO Pharmacy. All rights reserved. Licensed South Carolina Community Pharmacy.</p>
+          <p>© {new Date().getFullYear()} Airo Pharmacy. All rights reserved. Licensed by the South Carolina Board of Pharmacy, permit [number].</p>
           <p className="text-[12px]">Prescription dispensing, clinical assessments, and medication reviews are conducted exclusively by licensed pharmacists at our Charleston location.</p>
         </div>
       </div>

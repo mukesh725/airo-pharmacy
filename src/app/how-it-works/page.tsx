@@ -24,9 +24,9 @@ import { Button } from '@/components/ui/Button';
 import { tokens } from '@/lib/tokens';
 
 export const metadata: Metadata = {
-  title: `How It Works | ${tokens.brand.name}`,
+  title: `How Switching Works | ${tokens.brand.name}`,
   description:
-    'Discover how AIRO Pharmacy simplifies healthcare: 2-minute telephone prescription transfers, USP <795> custom compounding, monthly refill synchronization, transparent pricing, and same-day Charleston delivery.',
+    'Discover how Airo Pharmacy simplifies healthcare: prescription transfers in one phone call, refill synchronization, custom-made medicines, and free local delivery in Charleston.',
 };
 
 const FAQS = [
@@ -157,7 +157,7 @@ export default function HowItWorksPage() {
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="h-5 w-5 text-seed-red shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <strong className="text-[#222222] font-semibold text-[15px]">100% HIPAA Safe Harbor:</strong>{' '}
+                    <strong className="text-[#222222] font-semibold text-[15px]">Private and secure:</strong>{' '}
                     <span className="text-[#555555] text-[15px]">No sensitive medical or insurance data is ever transmitted over public website forms.</span>
                   </div>
                 </div>
@@ -227,7 +227,7 @@ export default function HowItWorksPage() {
               Precision USP &lt;795&gt; <span className="text-seed-red">Custom Compounding.</span>
             </h2>
             <p className="mt-4 text-[16px] sm:text-[18px] text-[#555555] leading-relaxed font-sans">
-              When commercially manufactured medications are discontinued, contain adverse allergens, or lack patient-appropriate dosing, our cleanroom-standard lab formulates individual solutions.
+              When commercially manufactured medications are discontinued, contain adverse allergens, or lack patient-appropriate dosing, our West Ashley lab formulates individual solutions.
             </p>
           </div>
 
@@ -521,7 +521,7 @@ export default function HowItWorksPage() {
               {"// PRICING TRANSPARENCY"}
             </div>
             <h2 className="mt-4 font-sans text-[32px] sm:text-[46px] font-bold tracking-tight text-[#222222] leading-tight">
-              Insurance Accepted. <span className="text-seed-red">No Surprise Copays.</span>
+              Insurance Accepted. <span className="text-seed-red">Price Told Up Front.</span>
             </h2>
             <p className="mt-4 text-[16px] sm:text-[18px] text-[#555555] leading-relaxed font-sans">
               We believe you have the right to know your medication costs before your prescription is dispensed. We work with all major plans and explore every avenue to keep your care affordable.

@@ -9,9 +9,9 @@ import { Button } from '@/components/ui/Button';
 import { tokens } from '@/lib/tokens';
 
 const NAV_ITEMS = [
-  { label: 'Home', href: '/' },
-  { label: 'How It Works', href: '/how-it-works' },
-  { label: 'About Us', href: '/about' },
+  { label: 'How switching works', href: '/how-it-works' },
+  { label: 'Services', href: '/#what-we-do' },
+  { label: 'About us', href: '/about' },
 ];
 
 export function Header() {
@@ -126,15 +126,14 @@ export function Header() {
           <a
             href={tokens.brand.phoneHref}
             className="inline-flex flex-shrink-0"
-            aria-label={`Call AIRO Pharmacy at ${tokens.brand.phone}`}
+            aria-label={`Call a pharmacist at ${tokens.brand.phone}`}
           >
             <Button
               variant="primary"
               size="sm"
               className="gap-2 text-[14px] font-semibold rounded-full px-5 py-2.5 shadow-sm whitespace-nowrap flex-shrink-0 bg-seed-red text-white hover:bg-seed-red-dark group"
             >
-              <span className="hidden sm:inline whitespace-nowrap">{tokens.brand.phone}</span>
-              <span className="sm:hidden whitespace-nowrap">Call</span>
+              <span className="whitespace-nowrap">Call a pharmacist: (843) 640-3036</span>
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
             </Button>
           </a>

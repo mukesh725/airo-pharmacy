@@ -16,7 +16,7 @@ describe('Public Informational Pages Suite (3-Page Model & Non-PHI Compliance)',
   it('renders HomePage with hero, primary call action, and zero web forms', () => {
     const { container } = render(<HomePage />);
     expect(
-      screen.getByRole('heading', { level: 1, name: /built around you/i })
+      screen.getByRole('heading', { level: 1, name: /answers the phone/i })
     ).toBeDefined();
     const phoneLinks = screen.getAllByRole('link', { name: /call/i });
     expect(phoneLinks.length).toBeGreaterThan(0);
@@ -63,13 +63,13 @@ describe('Public Informational Pages Suite (3-Page Model & Non-PHI Compliance)',
       screen.getByRole('heading', { name: /independent care, rooted in charleston/i })
     ).toBeDefined();
     expect(
-      screen.getByRole('heading', { name: /why independent pharmacy matters for you/i })
+      screen.getByRole('heading', { name: /why independent care matters/i })
     ).toBeDefined();
     expect(
-      screen.getByRole('heading', { name: /our clinical practice standards/i })
+      screen.getByRole('heading', { name: /our practice standards/i })
     ).toBeDefined();
     expect(
-      screen.getByRole('heading', { name: /facility location, hours & direct contact/i })
+      screen.getByRole('heading', { name: /ready to experience individualized pharmacy care/i })
     ).toBeDefined();
 
     // Verify verified address and telephone are present

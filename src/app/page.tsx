@@ -28,36 +28,35 @@ import { Button } from '@/components/ui/Button';
 import { tokens } from '@/lib/tokens';
 
 export const metadata: Metadata = {
-  title: `AIRO Pharmacy | Community & Compounding Pharmacy in Charleston, SC`,
+  title: 'Airo Pharmacy | Independent pharmacy in West Ashley, Charleston',
   description:
-    'Experience modern pharmacy care: custom USP <795> compounding, 2-minute phone prescription transfers, monthly refill synchronization, and same-day Charleston delivery.',
+    'A pharmacist who answers the phone. Prescription transfers in one call, prior authorization help, refill sync with free local delivery, and custom-made medicines in West Ashley.',
 };
 
 const FAQS = [
   {
-    question: 'What makes AIRO Pharmacy different from big-box retail chain pharmacies?',
+    question: 'Will I lose my refills if I switch?',
     answer:
-      'Unlike high-volume retail chains where patients wait in long lines and navigate automated phone trees, AIRO Pharmacy operates as a true clinical apothecary. You speak directly to our licensed South Carolina pharmacists on the first ring, your maintenance medications are synchronized to a single monthly delivery date, and we formulate customized non-sterile compounds on-site in our West Ashley laboratory.',
+      'No. Refills left on your prescriptions move with them. Controlled medicines have some limits, and we’ll explain those on the call.',
   },
   {
-    question: 'How do I transfer my prescriptions in under 2 minutes over the phone?',
+    question: 'Do I have to tell my doctor?',
     answer:
-      'Transferring is completely effortless with zero web forms or online paperwork. Simply call our Charleston team at (843) 640-3036 with your name, date of birth, and the name of your current pharmacy. Our licensed staff handles all communication directly with your previous pharmacy to transfer your active refills.',
+      'No. We let them know to send future prescriptions to Airo. Doctors can e-prescribe through Surescripts or fax (843) 459-7766.',
   },
   {
-    question: 'Does AIRO Pharmacy accept commercial insurance and Medicare Part D?',
+    question: 'Is my insurance accepted?',
     answer:
-      'Yes. We contract with most major commercial insurance providers, pharmacy benefit managers (PBMs), Medicare Part D prescription drug plans, and South Carolina Healthy Connections (Medicaid). We also accept HSA and FSA debit cards and always verify your copay upfront before dispensing.',
+      'We take most commercial plans, Medicare Part D and SC Healthy Connections (Medicaid). We’ll confirm yours while you’re on the phone.',
   },
   {
-    question: 'How do physicians and medical practices send prescriptions electronically?',
+    question: 'Will it cost more than a chain?',
     answer:
-      'Prescribers can transmit electronic prescriptions directly through standard certified EHR networks including Surescripts by searching for "AIRO Pharmacy" in Charleston, SC 29414 or locating our physical address at 1027 Physicians Dr, Suite 215.',
+      'Usually your copay is the same, because your insurance sets it. We tell you the price before we fill.',
   },
   {
-    question: 'What types of custom compounding do you prepare on-site?',
-    answer:
-      'Our cleanroom-standard non-sterile laboratory complies with USP <795> guidelines. We compound allergen-free and dye-free capsules, bioidentical hormone replacement therapy (BHRT), pediatric flavored suspensions, topical dermatological treatments, and custom veterinary medications for pets.',
+    question: 'What if I need something after 6 pm?',
+    answer: '[Explain after-hours plan.]',
   },
 ];
 
@@ -89,19 +88,19 @@ export default function HomePage() {
           <div className="max-w-2xl lg:max-w-3xl">
             {/* Tag */}
             <div className="inline-flex items-center gap-2 rounded-full border border-[#EAE6DF] bg-white/95 backdrop-blur-md px-4 py-1.5 text-[12px] font-bold tracking-wider uppercase text-seed-red shadow-xs mb-6 w-fit">
-              {"// INDEPENDENT CLINICAL CARE"}
+              Independent pharmacy in West Ashley
             </div>
 
-            {/* Headline (Original Content) */}
+            {/* Headline */}
             <h1 className="font-sans text-[40px] sm:text-[58px] lg:text-[70px] font-bold tracking-tight text-[#1A1715] leading-[1.08] mb-6">
-              Personalized Medicine <br className="hidden sm:inline" />
-              <span className="text-seed-red font-normal italic font-serif">&amp; Custom Care</span> <br className="hidden sm:inline" />
-              Built Around You.
+              Your prescriptions, <br className="hidden sm:inline" />
+              <span className="text-seed-red font-normal italic font-serif">looked after by a pharmacist</span> <br className="hidden sm:inline" />
+              who answers the phone.
             </h1>
 
-            {/* Description (Original Content) */}
+            {/* Description */}
             <p className="font-sans text-[18px] sm:text-[21px] text-[#3A3530] leading-relaxed mb-8 max-w-2xl font-normal">
-              Cleanroom compounding, bioidentical hormones, and concierge medication synchronization in Charleston. Direct access to your licensed clinical pharmacist — zero automated barriers.
+              Airo is an independent pharmacy in West Ashley. We sort out insurance problems, line up your refills, deliver to your door and make custom medicines in our own lab.
             </p>
 
             {/* Action Buttons */}
@@ -113,7 +112,7 @@ export default function HomePage() {
                   className="w-full sm:w-auto gap-2.5 text-[15px] font-semibold rounded-full px-8 py-4 shadow-lg bg-seed-red text-white hover:bg-seed-red-dark group border border-seed-red"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
-                  <span>Call (843) 640-3036 to Transfer</span>
+                  <span>Call to switch: (843) 640-3036</span>
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                 </Button>
               </a>
@@ -124,25 +123,25 @@ export default function HomePage() {
                   size="lg"
                   className="w-full sm:w-auto gap-2 text-[15px] font-semibold rounded-full px-7 py-4 bg-white/95 text-[#1A1715] hover:bg-white border-[#EAE6DF] shadow-xs"
                 >
-                  <span>How Care Works</span>
+                  <span>See how switching works</span>
                   <ArrowUpRight className="h-4 w-4 text-seed-red" aria-hidden="true" />
                 </Button>
               </Link>
             </div>
 
-            {/* Reassurance Pills (Original Content) */}
+            {/* Reassurance Pills */}
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] sm:text-[14px] text-[#4A4540] font-medium">
               <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur-xs px-3 py-1 rounded-full border border-[#EAE6DF]/70">
                 <CheckCircle2 className="h-4 w-4 text-seed-red" aria-hidden="true" />
-                Zero Web Forms
+                A pharmacist answers
               </span>
               <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur-xs px-3 py-1 rounded-full border border-[#EAE6DF]/70">
                 <CheckCircle2 className="h-4 w-4 text-seed-red" aria-hidden="true" />
-                2-Min Phone Onboarding
+                Switch in one call
               </span>
               <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur-xs px-3 py-1 rounded-full border border-[#EAE6DF]/70">
                 <CheckCircle2 className="h-4 w-4 text-seed-red" aria-hidden="true" />
-                100% HIPAA Safe Harbor
+                Open through lunch
               </span>
             </div>
           </div>
@@ -156,46 +155,46 @@ export default function HomePage() {
         <div className="w-full max-w-[1360px] mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#EAE6DF] text-center">
             <div className="py-4 md:py-0 md:px-6">
-              <p className="text-[32px] sm:text-[38px] font-bold text-[#1A1715] tracking-tight font-sans">
-                100%
+              <p className="text-[26px] sm:text-[32px] font-bold text-[#1A1715] tracking-tight font-sans">
+                Licensed in South Carolina
               </p>
-              <p className="text-[14px] font-semibold text-seed-red mt-1">Licensed SC Pharmacists</p>
+              <p className="text-[14px] font-semibold text-seed-red mt-1">Pharmacy permit [number]</p>
               <p className="text-[12px] text-[#7A7570] mt-0.5">South Carolina Board of Pharmacy Regulated</p>
             </div>
 
             <div className="py-4 md:py-0 md:px-6">
-              <p className="text-[32px] sm:text-[38px] font-bold text-[#1A1715] tracking-tight font-sans">
-                24–48 Hr
+              <p className="text-[26px] sm:text-[32px] font-bold text-[#1A1715] tracking-tight font-sans">
+                Custom medicines in 24–48 hours
               </p>
-              <p className="text-[14px] font-semibold text-seed-red mt-1">Compounding Turnaround</p>
-              <p className="text-[12px] text-[#7A7570] mt-0.5">Cleanroom Non-Sterile Custom Formulations</p>
+              <p className="text-[14px] font-semibold text-seed-red mt-1">Made in our West Ashley lab</p>
+              <p className="text-[12px] text-[#7A7570] mt-0.5">Prepared on doctor&apos;s prescription</p>
             </div>
 
             <div className="py-4 md:py-0 md:px-6">
-              <p className="text-[32px] sm:text-[38px] font-bold text-[#1A1715] tracking-tight font-sans">
-                Same-Day
+              <p className="text-[26px] sm:text-[32px] font-bold text-[#1A1715] tracking-tight font-sans">
+                Free local delivery
               </p>
-              <p className="text-[14px] font-semibold text-seed-red mt-1">Charleston Courier Delivery</p>
-              <p className="text-[12px] text-[#7A7570] mt-0.5">West Ashley, Downtown, Mt. Pleasant, Islands</p>
+              <p className="text-[14px] font-semibold text-seed-red mt-1">On eligible prescriptions in [delivery area]</p>
+              <p className="text-[12px] text-[#7A7570] mt-0.5">Direct to your door in Charleston</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* =========================================================================
-          3. THREE-STEP PROCESS CARDS ("How Your Care Works" - Hims Labs Style)
+          3. THREE-STEP PROCESS CARDS ("How to switch to Airo")
           ========================================================================= */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]" id="how-it-works-preview">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]" id="how-to-switch">
         <div className="w-full max-w-[1360px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] shadow-2xs">
               Simple &amp; Personal
             </div>
             <h2 className="mt-4 font-sans text-[32px] sm:text-[46px] font-bold tracking-tight text-[#1A1715] leading-tight">
-              How your care works.
+              How to switch to Airo
             </h2>
             <p className="mt-3 text-[16px] text-[#5A5550]">
-              No apps, no passwords, no online paperwork. Healthcare delivered with personal pharmacist attention.
+              You don&apos;t need to call your old pharmacy or your doctor. We do it.
             </p>
           </div>
 
@@ -207,17 +206,17 @@ export default function HomePage() {
                   01
                 </div>
                 <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  2-Minute Phone Transfer or e-Rx
+                  Call us
                 </h3>
                 <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
-                  Call our team at (843) 640-3036. We coordinate directly with your previous pharmacy or receive your doctor&apos;s electronic prescription via certified Surescripts.
+                  Give us your name, date of birth and the pharmacy you use now. It takes about two minutes. Doctors can e-prescribe to us through Surescripts.
                 </p>
               </div>
 
               <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Zero Web Forms</p>
-                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Surescripts: AIRO PHARMACY</p>
-                <p className="text-[11px] text-[#7A7570]">Charleston, SC 29414</p>
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">About 2 minutes</p>
+                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Surescripts: Airo Pharmacy</p>
+                <p className="text-[11px] text-[#7A7570]">Doctors can e-prescribe or fax (843) 459-7766</p>
               </div>
             </div>
 
@@ -228,17 +227,17 @@ export default function HomePage() {
                   02
                 </div>
                 <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  Precision USP &lt;795&gt; Compounding
+                  We move everything
                 </h3>
                 <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
-                  Tailored dosages, allergen-free capsules, bioidentical hormones, and flavored pediatric suspensions formulated in our West Ashley laboratory.
+                  We contact your old pharmacy, transfer your prescriptions and check your insurance.
                 </p>
               </div>
 
               <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Cleanroom Standard</p>
-                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">USP &lt;795&gt; Compliant</p>
-                <p className="text-[11px] text-[#7A7570]">Analytical Lot Logging &amp; Potency</p>
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Usually same day</p>
+                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Full transfer handled</p>
+                <p className="text-[11px] text-[#7A7570]">We contact your pharmacy and insurance</p>
               </div>
             </div>
 
@@ -249,17 +248,17 @@ export default function HomePage() {
                   03
                 </div>
                 <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  Doorstep Delivery or Suite Pickup
+                  Pick up or get it delivered
                 </h3>
                 <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
-                  Temperature-monitored courier delivery straight to your door across Charleston, or convenient pickup at our West Ashley medical suite.
+                  We call when it&apos;s ready and tell you the price. Collect it at Suite 215 or we bring it to you.
                 </p>
               </div>
 
               <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Same-Day Courier</p>
-                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Tamper-Evident Packaging</p>
-                <p className="text-[11px] text-[#7A7570]">Coordinated Telephone Dispatch</p>
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Price told up front</p>
+                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Free local delivery</p>
+                <p className="text-[11px] text-[#7A7570]">Or pickup at Suite 215</p>
               </div>
             </div>
           </div>
@@ -268,7 +267,7 @@ export default function HomePage() {
             <a href={tokens.brand.phoneHref}>
               <Button variant="primary" size="lg" className="rounded-full gap-2 font-semibold shadow-xs">
                 <Phone className="h-4 w-4" aria-hidden="true" />
-                <span>Call (843) 640-3036 to Get Started</span>
+                <span>Call to switch: (843) 640-3036</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Button>
             </a>
@@ -277,119 +276,103 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          4. WHAT WE FORMULATE & SPECIALIZE IN (Hims Labs 4-Column Panel Grid)
+          4. WHAT WE DO (4 Cards Grid)
           ========================================================================= */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 bg-white border-b border-[#EAE6DF]">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 bg-white border-b border-[#EAE6DF]" id="what-we-do">
         <div className="w-full max-w-[1360px] mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
             <div>
               <div className="inline-flex items-center gap-2 rounded-full bg-[#FAF7F2] px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] mb-3">
-                {"// CLINICAL SPECIALTIES"}
+                Services
               </div>
               <h2 className="font-sans text-[32px] sm:text-[44px] font-bold tracking-tight text-[#1A1715] leading-tight">
-                What we formulate &amp; specialize in.
+                What we do
               </h2>
               <p className="mt-2 text-[16px] text-[#5A5550] max-w-xl">
-                When standard commercially manufactured drugs fall short, our cleanroom lab compounds exact clinical formulations.
+                Personal pharmacy care, direct insurance help, and custom medicines made in our West Ashley lab.
               </p>
             </div>
 
-            <Link href="/how-it-works#compounding" className="mt-4 sm:mt-0 inline-flex items-center gap-1 text-[14px] font-semibold text-seed-red hover:underline">
-              <span>View Compounding Details</span>
+            <Link href="/how-it-works#services" className="mt-4 sm:mt-0 inline-flex items-center gap-1 text-[14px] font-semibold text-seed-red hover:underline">
+              <span>See all services and prices</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* Panel 1: Dermatology */}
+            {/* Card 1: Insurance and prior authorization help */}
+            <div className="rounded-[24px] bg-[#FAF7F2] p-7 border border-[#EAE6DF] flex flex-col justify-between hover:border-seed-red/40 transition-all shadow-2xs">
+              <div>
+                <div className="h-10 w-10 rounded-full bg-white flex items-center justify-center text-seed-red mb-5 shadow-2xs">
+                  <ShieldCheck className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <h3 className="font-sans text-[19px] font-bold text-[#1A1715] mb-2">
+                  Insurance and prior authorization help
+                </h3>
+                <p className="text-[13px] text-[#5A5550] leading-relaxed mb-4">
+                  Insurance won&apos;t cover it yet? We file the prior authorization with your doctor through CoverMyMeds and follow up until there&apos;s an answer.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-[#EAE6DF] flex items-center justify-between text-[12px] font-bold text-seed-red">
+                <span>Free</span>
+                <span className="text-[#6A645E] font-medium">We call you back</span>
+              </div>
+            </div>
+
+            {/* Card 2: Refill sync and delivery */}
+            <div className="rounded-[24px] bg-[#FAF7F2] p-7 border border-[#EAE6DF] flex flex-col justify-between hover:border-seed-red/40 transition-all shadow-2xs">
+              <div>
+                <div className="h-10 w-10 rounded-full bg-white flex items-center justify-center text-seed-red mb-5 shadow-2xs">
+                  <CalendarCheck className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <h3 className="font-sans text-[19px] font-bold text-[#1A1715] mb-2">
+                  Refill sync and delivery
+                </h3>
+                <p className="text-[13px] text-[#5A5550] leading-relaxed mb-4">
+                  All your regular medicines on one refill date each month, packed by morning, noon and evening if you want, delivered to your door.
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-[#EAE6DF] flex items-center justify-between text-[12px] font-bold text-seed-red">
+                <span>One trip a month</span>
+                <span className="text-[#6A645E] font-medium">Blister packs</span>
+              </div>
+            </div>
+
+            {/* Card 3: Custom-made medicines */}
             <div className="rounded-[24px] bg-[#FAF7F2] p-7 border border-[#EAE6DF] flex flex-col justify-between hover:border-seed-red/40 transition-all shadow-2xs">
               <div>
                 <div className="h-10 w-10 rounded-full bg-white flex items-center justify-center text-seed-red mb-5 shadow-2xs">
                   <Sparkles className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <h3 className="font-sans text-[19px] font-bold text-[#1A1715] mb-2">
-                  Dermatology &amp; Skin Care
+                  Custom-made medicines
                 </h3>
                 <p className="text-[13px] text-[#5A5550] leading-relaxed mb-4">
-                  Custom topical formulas, acne therapies, scar minimization gels, and anhydrous ointments.
+                  Hormone therapy creams, dye-free capsules, flavored children&apos;s liquids, skin preparations and medicines for pets, made to your doctor&apos;s prescription.
                 </p>
-                <div className="space-y-1.5 text-[12px] font-medium text-[#444444]">
-                  <p className="flex items-center gap-1.5">• Custom Acne Regimens</p>
-                  <p className="flex items-center gap-1.5">• Scar Reduction Gels</p>
-                  <p className="flex items-center gap-1.5">• Non-Comedogenic Bases</p>
-                </div>
               </div>
-              <div className="mt-6 pt-4 border-t border-[#EAE6DF] text-[12px] font-bold text-seed-red">
-                Dye-Free • Hypoallergenic
+              <div className="mt-6 pt-4 border-t border-[#EAE6DF] flex items-center justify-between text-[12px] font-bold text-seed-red">
+                <span>24–48 hours</span>
+                <span className="text-[#6A645E] font-medium">Priced before we start</span>
               </div>
             </div>
 
-            {/* Panel 2: BHRT */}
-            <div className="rounded-[24px] bg-[#FAF7F2] p-7 border border-[#EAE6DF] flex flex-col justify-between hover:border-seed-red/40 transition-all shadow-2xs">
-              <div>
-                <div className="h-10 w-10 rounded-full bg-white flex items-center justify-center text-seed-red mb-5 shadow-2xs">
-                  <HeartPulse className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <h3 className="font-sans text-[19px] font-bold text-[#1A1715] mb-2">
-                  Bioidentical Hormones (BHRT)
-                </h3>
-                <p className="text-[13px] text-[#5A5550] leading-relaxed mb-4">
-                  Customized estrogen, progesterone, and thyroid support formulated per clinician orders.
-                </p>
-                <div className="space-y-1.5 text-[12px] font-medium text-[#444444]">
-                  <p className="flex items-center gap-1.5">• Natural Progesterone</p>
-                  <p className="flex items-center gap-1.5">• Estradiol &amp; Estriol Creams</p>
-                  <p className="flex items-center gap-1.5">• Compounded Thyroid (T3/T4)</p>
-                </div>
-              </div>
-              <div className="mt-6 pt-4 border-t border-[#EAE6DF] text-[12px] font-bold text-seed-red">
-                Physiologic Exact Dosing
-              </div>
-            </div>
-
-            {/* Panel 3: Metabolic */}
+            {/* Card 4: Blood pressure and A1C checks */}
             <div className="rounded-[24px] bg-[#FAF7F2] p-7 border border-[#EAE6DF] flex flex-col justify-between hover:border-seed-red/40 transition-all shadow-2xs">
               <div>
                 <div className="h-10 w-10 rounded-full bg-white flex items-center justify-center text-seed-red mb-5 shadow-2xs">
                   <Activity className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <h3 className="font-sans text-[19px] font-bold text-[#1A1715] mb-2">
-                  Weight &amp; Metabolic Care
+                  Blood pressure and A1C checks
                 </h3>
                 <p className="text-[13px] text-[#5A5550] leading-relaxed mb-4">
-                  Physician-guided metabolic protocols, customized peptide formulas, and supportive wellness solutions.
+                  Walk in for a blood pressure or blood sugar (A1C) check and talk the result through with a pharmacist.
                 </p>
-                <div className="space-y-1.5 text-[12px] font-medium text-[#444444]">
-                  <p className="flex items-center gap-1.5">• Metabolic Protocols</p>
-                  <p className="flex items-center gap-1.5">• Customized Peptides</p>
-                  <p className="flex items-center gap-1.5">• Refill Synchronization</p>
-                </div>
               </div>
-              <div className="mt-6 pt-4 border-t border-[#EAE6DF] text-[12px] font-bold text-seed-red">
-                Clinician Collaborative
-              </div>
-            </div>
-
-            {/* Panel 4: Pediatric & Veterinary */}
-            <div className="rounded-[24px] bg-[#FAF7F2] p-7 border border-[#EAE6DF] flex flex-col justify-between hover:border-seed-red/40 transition-all shadow-2xs">
-              <div>
-                <div className="h-10 w-10 rounded-full bg-white flex items-center justify-center text-seed-red mb-5 shadow-2xs">
-                  <PawPrint className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <h3 className="font-sans text-[19px] font-bold text-[#1A1715] mb-2">
-                  Pediatric &amp; Veterinary
-                </h3>
-                <p className="text-[13px] text-[#5A5550] leading-relaxed mb-4">
-                  Kid-friendly natural flavoring and species-specific veterinary chews and ear pens.
-                </p>
-                <div className="space-y-1.5 text-[12px] font-medium text-[#444444]">
-                  <p className="flex items-center gap-1.5">• Dye-Free Liquid Syrups</p>
-                  <p className="flex items-center gap-1.5">• Tuna/Chicken Flavored Chews</p>
-                  <p className="flex items-center gap-1.5">• Transdermal Pet Ear Pens</p>
-                </div>
-              </div>
-              <div className="mt-6 pt-4 border-t border-[#EAE6DF] text-[12px] font-bold text-seed-red">
-                Sugar-Free Options
+              <div className="mt-6 pt-4 border-t border-[#EAE6DF] flex items-center justify-between text-[12px] font-bold text-seed-red">
+                <span>No appointment</span>
+                <span className="text-[#6A645E] font-medium">About 10 minutes</span>
               </div>
             </div>
           </div>
@@ -397,42 +380,73 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          5. EDITORIAL QUOTE & CLINICAL STAT SPLIT (Hims Labs Style)
+          5. SPEED & QUALITY CALLOUT ("If your pharmacy keeps letting you down, start here.")
           ========================================================================= */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]">
         <div className="w-full max-w-[1360px] mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            {/* Left: Textured Editorial Quote */}
-            <div className="lg:col-span-6 rounded-[32px] bg-[#EBE4D8] p-8 sm:p-12 border border-[#DFD7CA] flex flex-col justify-between min-h-[320px]">
-              <span className="text-[12px] font-bold uppercase tracking-widest text-seed-red font-sans">
-                Our Practice Standard
-              </span>
-              <p className="my-6 font-serif text-[26px] sm:text-[34px] italic text-[#1A1715] leading-snug">
-                &ldquo;{tokens.brand.tagline}&rdquo;
-              </p>
-              <p className="text-[13px] text-[#6A645E] font-medium">
-                AIRO Pharmacy • West Ashley Medical District, Charleston SC
-              </p>
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] shadow-2xs mb-4">
+              Common Problems We Solve
             </div>
+            <h2 className="font-sans text-[32px] sm:text-[44px] font-bold tracking-tight text-[#1A1715] leading-tight">
+              If your pharmacy keeps letting you down, start here.
+            </h2>
+          </div>
 
-            {/* Right: Key Turnaround & Review Stat */}
-            <div className="lg:col-span-6 rounded-[32px] bg-white p-8 sm:p-12 border border-[#EAE6DF] flex flex-col justify-between min-h-[320px] shadow-2xs">
-              <div>
-                <p className="text-[44px] sm:text-[56px] font-bold text-[#1A1715] font-sans tracking-tight">
-                  24–48 Hr
-                </p>
-                <h3 className="font-sans text-[22px] font-bold text-[#1A1715] mt-1 mb-3">
-                  Rapid custom compounding turnaround with direct clinician review.
-                </h3>
-                <p className="text-[15px] text-[#5A5550] leading-relaxed">
-                  Every formulation undergoes lot verification, precision analytical balance calibration, and direct review by a licensed South Carolina clinical pharmacist before dispensing.
-                </p>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            {/* Left: Items 1 & 2 */}
+            <div className="lg:col-span-6 rounded-[32px] bg-[#EBE4D8] p-8 sm:p-12 border border-[#DFD7CA] flex flex-col justify-between min-h-[320px]">
+              <div className="space-y-8">
+                <div>
+                  <p className="font-sans text-[18px] sm:text-[20px] font-bold text-[#1A1715]">
+                    &ldquo;My insurance needs a prior authorization.&rdquo;
+                  </p>
+                  <p className="text-[15px] sm:text-[16px] text-[#4A4540] mt-2 leading-relaxed">
+                    We file it with your doctor and call you with the answer.
+                  </p>
+                </div>
+
+                <div>
+                  <p className="font-sans text-[18px] sm:text-[20px] font-bold text-[#1A1715]">
+                    &ldquo;It&apos;s out of stock. Again.&rdquo;
+                  </p>
+                  <p className="text-[15px] sm:text-[16px] text-[#4A4540] mt-2 leading-relaxed">
+                    We find it or ask your doctor about an equivalent. You hear from us within [1 business day].
+                  </p>
+                </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-[#EAE6DF]">
+              <div className="mt-8 pt-4 border-t border-[#DFD7CA] text-[13px] text-[#6A645E] font-medium">
+                Airo Pharmacy • West Ashley, Charleston SC
+              </div>
+            </div>
+
+            {/* Right: Items 3 & 4 */}
+            <div className="lg:col-span-6 rounded-[32px] bg-white p-8 sm:p-12 border border-[#EAE6DF] flex flex-col justify-between min-h-[320px] shadow-2xs">
+              <div className="space-y-8">
+                <div>
+                  <p className="font-sans text-[18px] sm:text-[20px] font-bold text-[#1A1715]">
+                    &ldquo;I&apos;m at the pharmacy four times a month.&rdquo;
+                  </p>
+                  <p className="text-[15px] sm:text-[16px] text-[#5A5550] mt-2 leading-relaxed">
+                    We put every refill on one date.
+                  </p>
+                </div>
+
+                <div>
+                  <p className="font-sans text-[18px] sm:text-[20px] font-bold text-[#1A1715]">
+                    &ldquo;The standard pill doesn&apos;t work for me or my child.&rdquo;
+                  </p>
+                  <p className="text-[15px] sm:text-[16px] text-[#5A5550] mt-2 leading-relaxed">
+                    We make it the way you need it.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-8 pt-4 border-t border-[#EAE6DF]">
                 <a href={tokens.brand.phoneHref} className="inline-flex items-center gap-2 text-[14px] font-bold text-seed-red hover:underline">
                   <Phone className="h-4 w-4" aria-hidden="true" />
-                  <span>Speak with our lab team: (843) 640-3036</span>
+                  <span>Call a pharmacist: (843) 640-3036</span>
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </div>
@@ -442,7 +456,7 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          6. LIFESTYLE SPLIT WITH FLOATING CLINICIAN BUBBLE (Hims Labs Style)
+          6. MEDICATION SYNCHRONIZATION ("All your medicines. One day a month. At your door.")
           ========================================================================= */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 bg-white border-b border-[#EAE6DF]">
         <div className="w-full max-w-[1360px] mx-auto">
@@ -450,32 +464,32 @@ export default function HomePage() {
             {/* Left: Text & Lifestyle Points */}
             <div className="lg:col-span-6 space-y-6">
               <div className="inline-flex items-center gap-2 rounded-full bg-[#FAF7F2] px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF]">
-                Targeted to Your Lifestyle
+                Medication Synchronization
               </div>
               <h2 className="font-sans text-[32px] sm:text-[44px] font-bold tracking-tight text-[#1A1715] leading-tight">
-                Pharmacy care designed around your life.
+                All your medicines. One day a month. At your door.
               </h2>
               <p className="text-[16px] sm:text-[18px] text-[#5A5550] leading-relaxed font-sans">
-                Stop reorganizing your schedule around the drugstore. We synchronize all your family medications into one single delivery, packaged for simplicity.
+                We line up your regular medicines so they refill together. A pharmacist calls a few days before to check for changes, then we deliver.
               </p>
 
               <div className="space-y-4 pt-2">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="h-5 w-5 text-seed-red shrink-0 mt-0.5" aria-hidden="true" />
                   <span className="text-[15px] text-[#1A1715] font-medium">
-                    Single synchronized monthly delivery date for all chronic maintenance prescriptions.
+                    One refill date each month
                   </span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="h-5 w-5 text-seed-red shrink-0 mt-0.5" aria-hidden="true" />
                   <span className="text-[15px] text-[#1A1715] font-medium">
-                    Pre-sorted multi-dose blister packaging: morning, noon, and evening clearly marked.
+                    Morning, noon and evening packs if you want them
                   </span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="h-5 w-5 text-seed-red shrink-0 mt-0.5" aria-hidden="true" />
                   <span className="text-[15px] text-[#1A1715] font-medium">
-                    Temperature-controlled courier transport direct to your Charleston home or office.
+                    Free delivery on eligible prescriptions, same-day orders by [cutoff time]
                   </span>
                 </div>
               </div>
@@ -484,7 +498,7 @@ export default function HomePage() {
                 <a href={tokens.brand.phoneHref}>
                   <Button variant="primary" size="md" className="rounded-full gap-2 font-semibold">
                     <Phone className="h-4 w-4" aria-hidden="true" />
-                    <span>Call to Sync Prescriptions</span>
+                    <span>Call to set up refill sync</span>
                   </Button>
                 </a>
               </div>
@@ -509,13 +523,13 @@ export default function HomePage() {
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <p className="text-[13px] font-bold text-[#1A1715]">Licensed Clinical Pharmacist</p>
+                        <p className="text-[13px] font-bold text-[#1A1715]">Airo Pharmacy</p>
                         <span className="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">
-                          Verified Order
+                          Refill sync
                         </span>
                       </div>
                       <p className="text-[13px] text-[#444444] mt-1 leading-snug">
-                        &ldquo;Your custom dye-free compound is prepared and scheduled for afternoon courier delivery in West Ashley.&rdquo;
+                        &ldquo;All your regular medicines are lined up on one monthly date and delivered to your door in Charleston.&rdquo;
                       </p>
                     </div>
                   </div>
@@ -527,124 +541,118 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          7. THE COMPARISON MATRIX ("How We Compare" - Hims Labs Style)
+          7. THE COMPARISON MATRIX ("How Airo is different")
           ========================================================================= */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]" id="comparison">
         <div className="w-full max-w-[1100px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] shadow-2xs">
-              Clear Differentiation
+              Clear Comparison
             </div>
             <h2 className="mt-4 font-sans text-[32px] sm:text-[46px] font-bold tracking-tight text-[#1A1715] leading-tight">
-              How we compare.
+              How Airo is different
             </h2>
             <p className="mt-3 text-[16px] text-[#5A5550]">
-              See why patients, families, and prescribing physicians across Charleston choose independent care over retail chains.
+              See why patients across Charleston choose an independent pharmacy over a retail chain.
             </p>
           </div>
 
           {/* Comparison Table Container */}
           <div className="rounded-[28px] bg-white border border-[#EAE6DF] shadow-sm overflow-hidden">
             <div className="grid grid-cols-12 border-b border-[#EAE6DF] bg-[#FAF7F2] p-5 sm:p-6 text-[14px] font-bold text-[#1A1715]">
-              <div className="col-span-6 sm:col-span-6">Clinical Standard</div>
-              <div className="col-span-3 sm:col-span-3 text-center text-seed-red">AIRO Pharmacy</div>
-              <div className="col-span-3 sm:col-span-3 text-center text-[#7A7570]">Retail Chains</div>
+              <div className="col-span-6 sm:col-span-6">Service</div>
+              <div className="col-span-3 sm:col-span-3 text-center text-seed-red">Airo</div>
+              <div className="col-span-3 sm:col-span-3 text-center text-[#7A7570]">Typical chain</div>
             </div>
 
             <div className="divide-y divide-[#EAE6DF]">
               {/* Row 1 */}
               <div className="grid grid-cols-12 p-5 sm:p-6 items-center text-[13px] sm:text-[14px]">
                 <div className="col-span-6 font-semibold text-[#1A1715]">
-                  Direct Pharmacist Telephone Access
-                  <span className="block text-[12px] text-[#7A7570] font-normal">Speak with a clinician on first ring</span>
+                  Who answers the phone
                 </div>
-                <div className="col-span-3 text-center flex flex-col items-center justify-center">
-                  <CheckCircle2 className="h-6 w-6 text-seed-red" aria-hidden="true" />
-                  <span className="text-[11px] font-bold text-seed-red mt-1">Direct Line</span>
+                <div className="col-span-3 text-center flex flex-col items-center justify-center font-bold text-seed-red">
+                  <CheckCircle2 className="h-6 w-6 text-seed-red mb-1" aria-hidden="true" />
+                  <span>A pharmacist</span>
                 </div>
                 <div className="col-span-3 text-center flex flex-col items-center justify-center text-[#7A7570]">
-                  <XCircle className="h-6 w-6 text-[#A39E98]" aria-hidden="true" />
-                  <span className="text-[11px] mt-1">Automated Phone Loop</span>
+                  <XCircle className="h-6 w-6 text-[#A39E98] mb-1" aria-hidden="true" />
+                  <span>Phone menu or voicemail</span>
                 </div>
               </div>
 
               {/* Row 2 */}
               <div className="grid grid-cols-12 p-5 sm:p-6 items-center text-[13px] sm:text-[14px] bg-[#FAF7F2]/40">
                 <div className="col-span-6 font-semibold text-[#1A1715]">
-                  USP &lt;795&gt; Compounding Cleanroom
-                  <span className="block text-[12px] text-[#7A7570] font-normal">Tailored strengths, dye-free &amp; BHRT</span>
+                  Lunch closing
                 </div>
-                <div className="col-span-3 text-center flex flex-col items-center justify-center">
-                  <CheckCircle2 className="h-6 w-6 text-seed-red" aria-hidden="true" />
-                  <span className="text-[11px] font-bold text-seed-red mt-1">On-Site Lab</span>
+                <div className="col-span-3 text-center flex flex-col items-center justify-center font-bold text-seed-red">
+                  <CheckCircle2 className="h-6 w-6 text-seed-red mb-1" aria-hidden="true" />
+                  <span>Open through lunch</span>
                 </div>
                 <div className="col-span-3 text-center flex flex-col items-center justify-center text-[#7A7570]">
-                  <XCircle className="h-6 w-6 text-[#A39E98]" aria-hidden="true" />
-                  <span className="text-[11px] mt-1">Pre-Packaged Only</span>
+                  <XCircle className="h-6 w-6 text-[#A39E98] mb-1" aria-hidden="true" />
+                  <span>Often closed 1:30–2 pm</span>
                 </div>
               </div>
 
               {/* Row 3 */}
               <div className="grid grid-cols-12 p-5 sm:p-6 items-center text-[13px] sm:text-[14px]">
                 <div className="col-span-6 font-semibold text-[#1A1715]">
-                  Prescription Transfer Workflow
-                  <span className="block text-[12px] text-[#7A7570] font-normal">Zero web forms or tedious account setup</span>
+                  Prior authorization help
                 </div>
-                <div className="col-span-3 text-center flex flex-col items-center justify-center">
-                  <CheckCircle2 className="h-6 w-6 text-seed-red" aria-hidden="true" />
-                  <span className="text-[11px] font-bold text-seed-red mt-1">2-Min Phone Call</span>
+                <div className="col-span-3 text-center flex flex-col items-center justify-center font-bold text-seed-red">
+                  <CheckCircle2 className="h-6 w-6 text-seed-red mb-1" aria-hidden="true" />
+                  <span>We file and follow up</span>
                 </div>
                 <div className="col-span-3 text-center flex flex-col items-center justify-center text-[#7A7570]">
-                  <XCircle className="h-6 w-6 text-[#A39E98]" aria-hidden="true" />
-                  <span className="text-[11px] mt-1">Online Forms &amp; Lines</span>
+                  <XCircle className="h-6 w-6 text-[#A39E98] mb-1" aria-hidden="true" />
+                  <span>Usually left to you and your doctor</span>
                 </div>
               </div>
 
               {/* Row 4 */}
               <div className="grid grid-cols-12 p-5 sm:p-6 items-center text-[13px] sm:text-[14px] bg-[#FAF7F2]/40">
                 <div className="col-span-6 font-semibold text-[#1A1715]">
-                  Medication Synchronization (MedSync)
-                  <span className="block text-[12px] text-[#7A7570] font-normal">All maintenance prescriptions filled together</span>
+                  Custom-made medicines
                 </div>
-                <div className="col-span-3 text-center flex flex-col items-center justify-center">
-                  <CheckCircle2 className="h-6 w-6 text-seed-red" aria-hidden="true" />
-                  <span className="text-[11px] font-bold text-seed-red mt-1">1 Day / Month</span>
+                <div className="col-span-3 text-center flex flex-col items-center justify-center font-bold text-seed-red">
+                  <CheckCircle2 className="h-6 w-6 text-seed-red mb-1" aria-hidden="true" />
+                  <span>Made in our lab</span>
                 </div>
                 <div className="col-span-3 text-center flex flex-col items-center justify-center text-[#7A7570]">
-                  <XCircle className="h-6 w-6 text-[#A39E98]" aria-hidden="true" />
-                  <span className="text-[11px] mt-1">Multiple Trips / Month</span>
+                  <XCircle className="h-6 w-6 text-[#A39E98] mb-1" aria-hidden="true" />
+                  <span>Not offered</span>
                 </div>
               </div>
 
               {/* Row 5 */}
               <div className="grid grid-cols-12 p-5 sm:p-6 items-center text-[13px] sm:text-[14px]">
                 <div className="col-span-6 font-semibold text-[#1A1715]">
-                  Charleston Doorstep Delivery
-                  <span className="block text-[12px] text-[#7A7570] font-normal">Climate-protected courier transport</span>
+                  Refill sync and delivery
                 </div>
-                <div className="col-span-3 text-center flex flex-col items-center justify-center">
-                  <CheckCircle2 className="h-6 w-6 text-seed-red" aria-hidden="true" />
-                  <span className="text-[11px] font-bold text-seed-red mt-1">Dedicated Courier</span>
+                <div className="col-span-3 text-center flex flex-col items-center justify-center font-bold text-seed-red">
+                  <CheckCircle2 className="h-6 w-6 text-seed-red mb-1" aria-hidden="true" />
+                  <span>One date, delivered</span>
                 </div>
                 <div className="col-span-3 text-center flex flex-col items-center justify-center text-[#7A7570]">
-                  <XCircle className="h-6 w-6 text-[#A39E98]" aria-hidden="true" />
-                  <span className="text-[11px] mt-1">Slow Mail / Pickup</span>
+                  <XCircle className="h-6 w-6 text-[#A39E98] mb-1" aria-hidden="true" />
+                  <span>Varies by store</span>
                 </div>
               </div>
 
               {/* Row 6 */}
               <div className="grid grid-cols-12 p-5 sm:p-6 items-center text-[13px] sm:text-[14px] bg-[#FAF7F2]/40">
                 <div className="col-span-6 font-semibold text-[#1A1715]">
-                  Insurance Verification &amp; Transparent Pricing
-                  <span className="block text-[12px] text-[#7A7570] font-normal">Medicare, Medicaid, and commercial plans</span>
+                  Price
                 </div>
-                <div className="col-span-3 text-center flex flex-col items-center justify-center">
-                  <CheckCircle2 className="h-6 w-6 text-seed-red" aria-hidden="true" />
-                  <span className="text-[11px] font-bold text-seed-red mt-1">Upfront Copays</span>
+                <div className="col-span-3 text-center flex flex-col items-center justify-center font-bold text-seed-red">
+                  <CheckCircle2 className="h-6 w-6 text-seed-red mb-1" aria-hidden="true" />
+                  <span>Told before we fill</span>
                 </div>
                 <div className="col-span-3 text-center flex flex-col items-center justify-center text-[#7A7570]">
-                  <XCircle className="h-6 w-6 text-[#A39E98]" aria-hidden="true" />
-                  <span className="text-[11px] mt-1">Surprise Copays</span>
+                  <XCircle className="h-6 w-6 text-[#A39E98] mb-1" aria-hidden="true" />
+                  <span>Shown at pickup</span>
                 </div>
               </div>
             </div>
@@ -654,7 +662,7 @@ export default function HomePage() {
             <a href={tokens.brand.phoneHref}>
               <Button variant="primary" size="lg" className="rounded-full gap-2 font-semibold shadow-xs">
                 <Phone className="h-4 w-4" aria-hidden="true" />
-                <span>Switch to AIRO: (843) 640-3036</span>
+                <span>Call to switch: (843) 640-3036</span>
               </Button>
             </a>
           </div>
@@ -662,18 +670,18 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          8. CLINICAL SYSTEM SECTION (Nude Luxury Apothecary Palette)
+          8. CARE STANDARD ("How we keep your medicines safe")
           ========================================================================= */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 bg-[#F4EFE6] text-[#1A1715] border-b border-[#E5DDCF]">
         <div className="w-full max-w-[1360px] mx-auto text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#D8CFC0] bg-white/90 px-4 py-1.5 text-[12px] font-bold text-seed-red tracking-wider uppercase shadow-2xs mb-6">
-            THE AIRO CARE STANDARD
+            OUR CARE STANDARD
           </div>
           <h2 className="font-sans text-[32px] sm:text-[48px] font-bold tracking-tight text-[#1A1715] leading-tight max-w-2xl mx-auto mb-4">
-            A complete clinical care system built around you.
+            How we keep your medicines safe
           </h2>
           <p className="text-[16px] text-[#5A5550] max-w-xl mx-auto mb-16 leading-relaxed">
-            Bringing together cleanroom pharmaceutical formulation, synchronized maintenance care, and personal clinical telephony.
+            Every medicine is checked by a pharmacist and delivered under strict safety rules.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
@@ -683,14 +691,14 @@ export default function HomePage() {
                   <ShieldCheck className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  USP &lt;795&gt; Formulations
+                  Licensed and inspected
                 </h3>
                 <p className="text-[14px] text-[#5A5550] leading-relaxed">
-                  Analytical precision balances, micro-blending instruments, and batch potency records for individualized safety.
+                  Licensed by the South Carolina Board of Pharmacy, permit [number].
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#F2ECE1] text-[12px] font-bold text-seed-red">
-                100% Licensed SC Pharmacists
+                South Carolina permit [number]
               </div>
             </div>
 
@@ -700,14 +708,14 @@ export default function HomePage() {
                   <CalendarCheck className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  MedSync Adherence
+                  Made to standard
                 </h3>
                 <p className="text-[14px] text-[#5A5550] leading-relaxed">
-                  All active prescriptions aligned to one single delivery date, with tamper-evident multi-dose blister packaging.
+                  Custom medicines made to USP &lt;795&gt; non-sterile compounding standards and checked by a pharmacist before they leave the lab.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#F2ECE1] text-[12px] font-bold text-seed-red">
-                Zero Interruptions in Therapy
+                Checked by a pharmacist
               </div>
             </div>
 
@@ -717,46 +725,47 @@ export default function HomePage() {
                   <Phone className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  Direct Clinician Telephony
+                  Delivered safely
                 </h3>
                 <p className="text-[14px] text-[#5A5550] leading-relaxed">
-                  Call and speak directly with your pharmacist on the first ring. Discuss interactions, side effects, and custom dosing.
+                  Tamper-evident packaging and temperature-monitored delivery.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#F2ECE1] text-[12px] font-bold text-seed-red">
-                Direct Telephony • No Menus
+                Monitored delivery
               </div>
             </div>
           </div>
         </div>
       </section>
 
+
       {/* =========================================================================
-          9. CLINICAL LEADERSHIP & MEDICAL PARTNERS (Hims Labs Style)
+          9. LEADERSHIP & TESTIMONIALS ("The person behind the counter")
           ========================================================================= */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]" id="clinical-team">
         <div className="w-full max-w-[1360px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] shadow-2xs">
-              Clinical Excellence
+              Our Pharmacist &amp; Patients
             </div>
             <h2 className="mt-4 font-sans text-[32px] sm:text-[46px] font-bold tracking-tight text-[#1A1715] leading-tight">
-              Led by leaders in pharmacy &amp; medicine.
+              The person behind the counter
             </h2>
             <p className="mt-3 text-[16px] text-[#5A5550]">
-              Our licensed South Carolina clinical pharmacists collaborate directly with Charleston physicians every day.
+              Meet your local pharmacist and hear what patients say.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            {/* Card 1: Lead Clinical Pharmacist */}
+            {/* Card 1: Pharmacist */}
             <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs">
               <div>
                 <div className="flex items-center gap-4 mb-6">
                   <div className="relative h-16 w-16 rounded-full overflow-hidden border-2 border-white shadow-xs shrink-0">
                     <Image
                       src="/images/pharmacist-counseling.jpg"
-                      alt="Licensed South Carolina clinical compounding pharmacist"
+                      alt="Airo Pharmacy licensed pharmacist"
                       fill
                       sizes="64px"
                       loading="eager"
@@ -765,17 +774,17 @@ export default function HomePage() {
                   </div>
                   <div>
                     <h3 className="font-sans text-[18px] font-bold text-[#1A1715]">
-                      Clinical Pharmacy Lead
+                      [Full name], PharmD
                     </h3>
                     <p className="text-[12px] font-semibold text-seed-red">
-                      PharmD • Licensed SC Pharmacist
+                      South Carolina pharmacist license [number]
                     </p>
-                    <p className="text-[11px] text-[#7A7570]">USP &lt;795&gt; Lab Director</p>
+                    <p className="text-[11px] text-[#7A7570]">Pharmacist in Charge</p>
                   </div>
                 </div>
 
                 <p className="font-serif italic text-[15px] text-[#333333] leading-relaxed">
-                  &ldquo;We practice pharmacy the way it was originally intended — taking the time to formulate individual solutions when commercial manufacturing cannot meet a patient&apos;s unique clinical needs.&rdquo;
+                  &ldquo;[One or two sentences in the pharmacist&apos;s own words about why they opened Airo.]&rdquo;
                 </p>
               </div>
 
@@ -784,14 +793,14 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Card 2: Physician Practice Partner */}
+            {/* Card 2: Patient Google Review */}
             <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs">
               <div>
                 <div className="flex items-center gap-4 mb-6">
                   <div className="relative h-16 w-16 rounded-full overflow-hidden border-2 border-white shadow-xs shrink-0">
                     <Image
                       src="/images/pharmacist-consultant.jpg"
-                      alt="Clinical medical partner in Charleston SC"
+                      alt="Patient review of Airo Pharmacy"
                       fill
                       sizes="64px"
                       loading="eager"
@@ -800,22 +809,30 @@ export default function HomePage() {
                   </div>
                   <div>
                     <h3 className="font-sans text-[18px] font-bold text-[#1A1715]">
-                      Medical Practice Collaborator
+                      [First name]
                     </h3>
                     <p className="text-[12px] font-semibold text-seed-red">
-                      MD • Charleston Clinical Practice
+                      [month year], Google review
                     </p>
-                    <p className="text-[11px] text-[#7A7570]">West Ashley Medical District</p>
+                    <p className="text-[11px] text-[#7A7570]">Verified Patient</p>
                   </div>
                 </div>
 
                 <p className="font-serif italic text-[15px] text-[#333333] leading-relaxed">
-                  &ldquo;Having an independent, USP-compliant compounding lab right here in West Ashley allows us to prescribe exact dosages and tailored therapies with complete clinical confidence.&rdquo;
+                  &ldquo;[Paste a real Google review]&rdquo;
                 </p>
               </div>
 
               <div className="mt-6 pt-4 border-t border-[#DFD7CA] text-[12px] text-[#6A645E]">
-                Certified Surescripts Electronic Prescribing Partner
+                <a
+                  href={tokens.brand.address.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-[13px] font-semibold text-seed-red hover:underline"
+                >
+                  <span>Read all our reviews on Google</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
               </div>
             </div>
           </div>
@@ -823,35 +840,37 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          10. BENTO RESULTS & SOCIAL PROOF GRID (Hims Labs Style)
+          10. OUTCOMES & METRICS ("You'll know the price before we fill it.")
           ========================================================================= */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 bg-white border-b border-[#EAE6DF]">
         <div className="w-full max-w-[1360px] mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FAF7F2] px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF]">
-              Measurable Outcomes
+              Upfront Pricing
             </div>
             <h2 className="mt-4 font-sans text-[32px] sm:text-[46px] font-bold tracking-tight text-[#1A1715] leading-tight">
-              Real results you can count on.
+              You&apos;ll know the price before we fill it.
             </h2>
             <p className="mt-3 text-[16px] text-[#5A5550]">
-              Independent care trusted by patients, families, and healthcare practices across Charleston.
+              We tell you your cost up front. If a discount card or cash price is lower than your copay, we tell you that too.
             </p>
           </div>
 
           {/* Bento Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* Box 1: Adherence Stat */}
+            {/* Box 1: Metric slot 1 (Insurance accepted) */}
             <div className="rounded-[28px] bg-[#FAF7F2] p-8 border border-[#EAE6DF] flex flex-col justify-between shadow-2xs">
-              <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Adherence Metric</span>
+              <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Coverage</span>
               <div className="my-6">
-                <p className="text-[48px] sm:text-[56px] font-bold text-[#1A1715] tracking-tight font-sans">98%</p>
-                <p className="text-[14px] text-[#5A5550] mt-1 font-medium leading-relaxed">
-                  Reported medication adherence rate among patients enrolled in our monthly refill sync program.
+                <p className="text-[26px] sm:text-[30px] font-bold text-[#1A1715] tracking-tight font-sans leading-tight">
+                  Insurance accepted
+                </p>
+                <p className="text-[14px] text-[#5A5550] mt-3 font-medium leading-relaxed">
+                  Commercial plans, Medicare Part D, SC Healthy Connections (Medicaid), HSA and FSA cards
                 </p>
               </div>
               <div className="text-[12px] font-semibold text-seed-red">
-                MedSync Adherence
+                Price told up front
               </div>
             </div>
 
@@ -866,40 +885,42 @@ export default function HomePage() {
                 className="object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-6 text-white">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Lowcountry Courier</p>
-                <p className="text-[15px] font-bold text-white mt-0.5">Tamper-Evident Delivery</p>
-                <p className="text-[12px] text-white/80 mt-1">Temperature-controlled packaging</p>
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Local Delivery</p>
+                <p className="text-[15px] font-bold text-white mt-0.5">Tamper-evident packaging</p>
+                <p className="text-[12px] text-white/80 mt-1">Temperature-monitored delivery</p>
               </div>
             </div>
 
-            {/* Box 3: Volume & Experience */}
+            {/* Box 3: Metric slot 2 (Google Rating) */}
             <div className="rounded-[28px] bg-[#FAF7F2] p-8 border border-[#EAE6DF] flex flex-col justify-between shadow-2xs">
-              <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Prescription Volume</span>
+              <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Patient Reviews</span>
               <div className="my-6">
-                <p className="text-[48px] sm:text-[56px] font-bold text-[#1A1715] tracking-tight font-sans">10k+</p>
-                <p className="text-[14px] text-[#5A5550] mt-1 font-medium leading-relaxed">
-                  Prescriptions dispensed and reviewed by licensed South Carolina pharmacists at our facility.
+                <p className="text-[44px] sm:text-[52px] font-bold text-[#1A1715] tracking-tight font-sans">
+                  [4.9] on Google
+                </p>
+                <p className="text-[14px] text-[#5A5550] mt-2 font-medium leading-relaxed">
+                  From [number] patient reviews
                 </p>
               </div>
               <div className="text-[12px] font-semibold text-seed-red">
-                Charleston Apothecary
+                West Ashley, Charleston
               </div>
             </div>
 
-            {/* Box 4: Zero PHI Guarantee */}
+            {/* Box 4: Direct Phone Care */}
             <div className="rounded-[28px] bg-[#F2ECE4] p-8 text-[#1A1715] border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
-              <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">HIPAA Safe Harbor</span>
+              <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Privacy</span>
               <div className="my-6">
                 <div className="h-10 w-10 rounded-full bg-white flex items-center justify-center text-seed-red mb-3 shadow-2xs">
                   <ShieldCheck className="h-5 w-5" aria-hidden="true" />
                 </div>
-                <p className="text-[20px] font-bold text-[#1A1715]">Zero Online Forms</p>
+                <p className="text-[20px] font-bold text-[#1A1715]">Direct phone care</p>
                 <p className="text-[13px] text-[#5A5550] mt-1 leading-relaxed">
-                  We protect your privacy by keeping all medical and prescription discussions strictly over direct telephony.
+                  We protect your privacy by handling your prescriptions directly over the phone with your pharmacist.
                 </p>
               </div>
               <div className="text-[12px] font-semibold text-seed-red">
-                100% Non-PHI Web Architecture
+                Your privacy is protected
               </div>
             </div>
           </div>
@@ -907,19 +928,19 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          11. CLEAN HAIRLINE FAQ ACCORDION (Hims Labs Style)
+          11. FAQ ACCORDION
           ========================================================================= */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]" id="faqs">
         <div className="w-full max-w-4xl mx-auto">
           <div className="text-center mb-14">
             <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] shadow-2xs">
-              Clear Guidance
+              Questions &amp; Answers
             </div>
             <h2 className="mt-4 font-sans text-[32px] sm:text-[44px] font-bold tracking-tight text-[#1A1715]">
-              Frequently Asked Questions.
+              Frequently asked questions.
             </h2>
             <p className="mt-3 text-[16px] text-[#5A5550]">
-              Everything you need to know about transferring your prescriptions, compounding, and delivery.
+              Everything you need to know about switching, pricing, and refills.
             </p>
           </div>
 
@@ -947,7 +968,7 @@ export default function HomePage() {
               href="/how-it-works#faqs"
               className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-seed-red hover:underline"
             >
-              <span>View All Process &amp; Insurance FAQs</span>
+              <span>Have another question? Call (843) 640-3036</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
@@ -955,15 +976,15 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          12. BOTTOM ATMOSPHERIC BILLBOARD CTA (Hims Labs Style)
+          12. FINAL CTA ("Ready to switch? It takes one phone call.")
           ========================================================================= */}
       <section className="bg-white py-20 px-4 sm:px-6 lg:px-8 xl:px-10">
         <div className="w-full max-w-[1360px] mx-auto">
-          <div className="relative overflow-hidden rounded-[36px] bg-[#1A1715] text-white min-h-[480px] flex items-center justify-center p-6 sm:p-12 lg:p-16">
+          <div className="relative overflow-hidden rounded-[36px] bg-[#1A1715] text-white min-h-[440px] flex items-center justify-center p-6 sm:p-12 lg:p-16">
             <div className="absolute inset-0 z-0">
               <Image
                 src="/images/charleston-roots.jpg"
-                alt="Charleston Lowcountry roots representing AIRO Pharmacy care"
+                alt="Charleston Lowcountry roots representing Airo Pharmacy care"
                 fill
                 priority
                 className="object-cover object-center filter brightness-[0.42] contrast-[1.08]"
@@ -974,14 +995,14 @@ export default function HomePage() {
             <div className="relative z-10 max-w-2xl mx-auto text-center">
               <div className="rounded-[28px] bg-black/45 backdrop-blur-2xl border border-white/25 p-8 sm:p-12 shadow-2xl">
                 <div className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-[12px] font-semibold text-white mb-6">
-                  Ready to Experience Personal Care?
+                  Switch to Airo
                 </div>
                 <h2 className="font-sans text-[30px] sm:text-[44px] font-bold tracking-tight text-white leading-tight mb-4">
-                  Experience Pharmacy the Way <br />
-                  <span className="italic font-normal font-serif">It Was Meant to Be.</span>
+                  Ready to switch? <br />
+                  <span className="italic font-normal font-serif">It takes one phone call.</span>
                 </h2>
                 <p className="text-[15px] sm:text-[16px] text-white/80 leading-relaxed font-sans mb-8">
-                  Call our Charleston clinical team today or visit our West Ashley consultation suite. Transferring takes less than 2 minutes over the phone with zero web forms.
+                  Tell us your name and your current pharmacy. We move every prescription for you.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -992,21 +1013,26 @@ export default function HomePage() {
                       className="w-full sm:w-auto gap-2.5 text-[15px] font-semibold rounded-full px-8 py-3.5 shadow-lg bg-seed-red text-white hover:bg-seed-red-dark"
                     >
                       <Phone className="h-4 w-4" aria-hidden="true" />
-                      <span>Call (843) 640-3036 to Transfer</span>
+                      <span>Call (843) 640-3036</span>
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                     </Button>
                   </a>
-                  <Link href="/about#location-hours" className="w-full sm:w-auto">
+                  <a
+                    href={tokens.brand.address.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto"
+                  >
                     <Button
                       variant="outline"
                       size="lg"
                       className="w-full sm:w-auto gap-2 text-[15px] font-semibold rounded-full px-8 py-3.5 bg-white/10 text-white border-white/30 hover:bg-white/20"
                     >
                       <MapPin className="h-4 w-4" aria-hidden="true" />
-                      <span>West Ashley Location</span>
+                      <span>Get directions</span>
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                     </Button>
-                  </Link>
+                  </a>
                 </div>
               </div>
             </div>
