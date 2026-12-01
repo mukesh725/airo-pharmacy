@@ -16,7 +16,7 @@ describe('Public Informational Pages Suite (3-Page Model & Non-PHI Compliance)',
   it('renders HomePage with hero, primary call action, and zero web forms', () => {
     const { container } = render(<HomePage />);
     expect(
-      screen.getByRole('heading', { level: 1, name: /answers the phone/i })
+      screen.getByRole('heading', { level: 1, name: /built around your care/i })
     ).toBeDefined();
     const phoneLinks = screen.getAllByRole('link', { name: /call/i });
     expect(phoneLinks.length).toBeGreaterThan(0);

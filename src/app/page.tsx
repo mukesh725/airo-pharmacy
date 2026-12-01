@@ -97,9 +97,8 @@ export default function HomePage() {
 
             {/* Headline with UX-balanced scale */}
             <h1 className="font-sans text-[34px] sm:text-[44px] lg:text-[48px] xl:text-[54px] font-bold tracking-tight text-[#1A1715] leading-[1.12] mb-3.5 sm:mb-4">
-              Your prescriptions, <br className="hidden sm:inline" />
-              <span className="text-seed-red font-normal italic font-serif">looked after by a pharmacist</span> <br className="hidden sm:inline" />
-              who answers the phone.
+              Your neighborhood pharmacy, <br className="hidden sm:inline" />
+              <span className="text-seed-red font-normal italic font-serif">built around your care.</span>
             </h1>
 
             {/* Subhead with optimal reading line-length */}
