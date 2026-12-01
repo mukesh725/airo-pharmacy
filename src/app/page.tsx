@@ -186,101 +186,7 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          3. THREE-STEP PROCESS CARDS ("How to switch to Airo")
-          ========================================================================= */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]" id="how-to-switch">
-        <div className="w-full max-w-[1360px] mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-14">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] shadow-2xs">
-              Simple &amp; Personal
-            </div>
-            <h2 className="mt-4 font-sans text-[32px] sm:text-[46px] font-bold tracking-tight text-[#1A1715] leading-tight">
-              How to switch to Airo
-            </h2>
-            <p className="mt-3 text-[16px] text-[#5A5550]">
-              You don&apos;t need to call your old pharmacy or your doctor. We do it.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {/* Step 1 */}
-            <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
-              <div>
-                <div className="h-11 w-11 rounded-full bg-white flex items-center justify-center text-seed-red font-bold text-[14px] shadow-2xs mb-6">
-                  01
-                </div>
-                <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  Call us
-                </h3>
-                <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
-                  Give us your name, date of birth and the pharmacy you use now. It takes about two minutes. Doctors can e-prescribe to us through Surescripts.
-                </p>
-              </div>
-
-              <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">About 2 minutes</p>
-                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Surescripts: Airo Pharmacy</p>
-                <p className="text-[11px] text-[#7A7570]">Doctors can e-prescribe or fax (843) 459-7766</p>
-              </div>
-            </div>
-
-            {/* Step 2 */}
-            <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
-              <div>
-                <div className="h-11 w-11 rounded-full bg-white flex items-center justify-center text-seed-red font-bold text-[14px] shadow-2xs mb-6">
-                  02
-                </div>
-                <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  We move everything
-                </h3>
-                <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
-                  We contact your old pharmacy, transfer your prescriptions and check your insurance.
-                </p>
-              </div>
-
-              <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Usually same day</p>
-                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Full transfer handled</p>
-                <p className="text-[11px] text-[#7A7570]">We contact your pharmacy and insurance</p>
-              </div>
-            </div>
-
-            {/* Step 3 */}
-            <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
-              <div>
-                <div className="h-11 w-11 rounded-full bg-white flex items-center justify-center text-seed-red font-bold text-[14px] shadow-2xs mb-6">
-                  03
-                </div>
-                <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
-                  Pick up or get it delivered
-                </h3>
-                <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
-                  We call when it&apos;s ready and tell you the price. Collect it at Suite 215 or we bring it to you.
-                </p>
-              </div>
-
-              <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
-                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Price told up front</p>
-                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Free local delivery</p>
-                <p className="text-[11px] text-[#7A7570]">Or pickup at Suite 215</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-12 text-center">
-            <a href={tokens.brand.phoneHref}>
-              <Button variant="primary" size="lg" className="rounded-full gap-2 font-semibold shadow-xs">
-                <Phone className="h-4 w-4" aria-hidden="true" />
-                <span>Call to switch: (843) 640-3036</span>
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </Button>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* =========================================================================
-          4. WHAT WE DO (4 Cards Grid)
+          3. WHAT WE DO (4 Cards Grid)
           ========================================================================= */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 bg-white border-b border-[#EAE6DF]" id="what-we-do">
         <div className="w-full max-w-[1360px] mx-auto">
@@ -384,7 +290,7 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          5. SPEED & QUALITY CALLOUT ("If your pharmacy keeps letting you down, start here.")
+          4. COMMON PROBLEMS WE SOLVE ("If your pharmacy keeps letting you down, start here.")
           ========================================================================= */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]">
         <div className="w-full max-w-[1360px] mx-auto">
@@ -455,6 +361,100 @@ export default function HomePage() {
                 </a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
+          5. THREE-STEP PROCESS CARDS ("How to switch to Airo")
+          ========================================================================= */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 xl:px-10 border-b border-[#EAE6DF]" id="how-to-switch">
+        <div className="w-full max-w-[1360px] mx-auto">
+          <div className="text-center max-w-2xl mx-auto mb-14">
+            <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-[12px] font-bold tracking-wider uppercase text-seed-red border border-[#EAE6DF] shadow-2xs">
+              Simple &amp; Personal
+            </div>
+            <h2 className="mt-4 font-sans text-[32px] sm:text-[46px] font-bold tracking-tight text-[#1A1715] leading-tight">
+              How to switch to Airo
+            </h2>
+            <p className="mt-3 text-[16px] text-[#5A5550]">
+              You don&apos;t need to call your old pharmacy or your doctor. We do it.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            {/* Step 1 */}
+            <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
+              <div>
+                <div className="h-11 w-11 rounded-full bg-white flex items-center justify-center text-seed-red font-bold text-[14px] shadow-2xs mb-6">
+                  01
+                </div>
+                <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
+                  Call us
+                </h3>
+                <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
+                  Give us your name, date of birth and the pharmacy you use now. It takes about two minutes. Doctors can e-prescribe to us through Surescripts.
+                </p>
+              </div>
+
+              <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">About 2 minutes</p>
+                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Surescripts: Airo Pharmacy</p>
+                <p className="text-[11px] text-[#7A7570]">Doctors can e-prescribe or fax (843) 459-7766</p>
+              </div>
+            </div>
+
+            {/* Step 2 */}
+            <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
+              <div>
+                <div className="h-11 w-11 rounded-full bg-white flex items-center justify-center text-seed-red font-bold text-[14px] shadow-2xs mb-6">
+                  02
+                </div>
+                <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
+                  We move everything
+                </h3>
+                <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
+                  We contact your old pharmacy, transfer your prescriptions and check your insurance.
+                </p>
+              </div>
+
+              <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Usually same day</p>
+                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Full transfer handled</p>
+                <p className="text-[11px] text-[#7A7570]">We contact your pharmacy and insurance</p>
+              </div>
+            </div>
+
+            {/* Step 3 */}
+            <div className="rounded-[28px] bg-[#F2ECE4] p-8 border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
+              <div>
+                <div className="h-11 w-11 rounded-full bg-white flex items-center justify-center text-seed-red font-bold text-[14px] shadow-2xs mb-6">
+                  03
+                </div>
+                <h3 className="font-sans text-[20px] font-bold text-[#1A1715] mb-2.5">
+                  Pick up or get it delivered
+                </h3>
+                <p className="text-[14px] text-[#5A5550] leading-relaxed mb-6 font-sans">
+                  We call when it&apos;s ready and tell you the price. Collect it at Suite 215 or we bring it to you.
+                </p>
+              </div>
+
+              <div className="rounded-2xl bg-white p-4 border border-[#E8E2D8]">
+                <p className="text-[11px] uppercase font-bold text-seed-red tracking-wider">Price told up front</p>
+                <p className="text-[13px] font-semibold text-[#1A1715] mt-0.5">Free local delivery</p>
+                <p className="text-[11px] text-[#7A7570]">Or pickup at Suite 215</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-12 text-center">
+            <a href={tokens.brand.phoneHref}>
+              <Button variant="primary" size="lg" className="rounded-full gap-2 font-semibold shadow-xs">
+                <Phone className="h-4 w-4" aria-hidden="true" />
+                <span>Call to switch: (843) 640-3036</span>
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Button>
+            </a>
           </div>
         </div>
       </section>
