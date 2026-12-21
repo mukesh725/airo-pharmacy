@@ -97,6 +97,9 @@ export default function HomePage() {
 
             {/* Headline with UX-balanced scale */}
             <h1 className="font-sans text-[34px] sm:text-[44px] lg:text-[48px] xl:text-[54px] font-bold tracking-tight text-[#1A1715] leading-[1.12] mb-3.5 sm:mb-4">
+              Your prescriptions, <br className="hidden sm:inline" />
+              <span className="text-seed-red font-normal italic font-serif">looked after by a pharmacist</span> <br className="hidden sm:inline" />
+              who answers the phone.
               Your neighborhood pharmacy, <br className="hidden sm:inline" />
               <span className="text-seed-red font-normal italic font-serif">built around your care.</span>
             </h1>
@@ -157,27 +160,27 @@ export default function HomePage() {
       <section className="bg-white py-8 px-4 sm:px-6 lg:px-8 border-b border-[#EAE6DF]">
         <div className="w-full max-w-[1360px] mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#EAE6DF] text-center">
-            <div className="py-4 md:py-0 md:px-6">
-              <p className="text-[26px] sm:text-[32px] font-bold text-[#1A1715] tracking-tight font-sans">
+            <div className="py-4 md:py-2 md:px-6 flex flex-col items-center justify-center">
+              <p className="text-[20px] sm:text-[22px] xl:text-[25px] font-bold text-[#1A1715] tracking-tight leading-snug font-sans">
                 Licensed in South Carolina
               </p>
-              <p className="text-[14px] font-semibold text-seed-red mt-1">Pharmacy permit [number]</p>
+              <p className="text-[14px] font-semibold text-seed-red mt-1.5">Pharmacy permit PY.24529PY</p>
               <p className="text-[12px] text-[#7A7570] mt-0.5">South Carolina Board of Pharmacy Regulated</p>
             </div>
 
-            <div className="py-4 md:py-0 md:px-6">
-              <p className="text-[26px] sm:text-[32px] font-bold text-[#1A1715] tracking-tight font-sans">
+            <div className="py-4 md:py-2 md:px-6 flex flex-col items-center justify-center">
+              <p className="text-[20px] sm:text-[22px] xl:text-[25px] font-bold text-[#1A1715] tracking-tight leading-snug font-sans">
                 Custom medicines in 24–48 hours
               </p>
-              <p className="text-[14px] font-semibold text-seed-red mt-1">Made in our West Ashley lab</p>
+              <p className="text-[14px] font-semibold text-seed-red mt-1.5">Made in our West Ashley lab</p>
               <p className="text-[12px] text-[#7A7570] mt-0.5">Prepared on doctor&apos;s prescription</p>
             </div>
 
-            <div className="py-4 md:py-0 md:px-6">
-              <p className="text-[26px] sm:text-[32px] font-bold text-[#1A1715] tracking-tight font-sans">
+            <div className="py-4 md:py-2 md:px-6 flex flex-col items-center justify-center">
+              <p className="text-[20px] sm:text-[22px] xl:text-[25px] font-bold text-[#1A1715] tracking-tight leading-snug font-sans">
                 Free local delivery
               </p>
-              <p className="text-[14px] font-semibold text-seed-red mt-1">On eligible prescriptions in [delivery area]</p>
+              <p className="text-[14px] font-semibold text-seed-red mt-1.5">On eligible prescriptions in [delivery area]</p>
               <p className="text-[12px] text-[#7A7570] mt-0.5">Direct to your door in Charleston</p>
             </div>
           </div>
@@ -697,11 +700,11 @@ export default function HomePage() {
                   Licensed and inspected
                 </h3>
                 <p className="text-[14px] text-[#5A5550] leading-relaxed">
-                  Licensed by the South Carolina Board of Pharmacy, permit [number].
+                  Licensed by the South Carolina Board of Pharmacy, permit PY.24529PY.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-[#F2ECE1] text-[12px] font-bold text-seed-red">
-                South Carolina permit [number]
+                South Carolina permit PY.24529PY
               </div>
             </div>
 

@@ -38,7 +38,7 @@ export function Footer() {
             </p>
             <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[12px] font-semibold text-seed-red border border-[#EAE6DF] shadow-xs">
               <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span>Licensed by the South Carolina Board of Pharmacy, permit [number].</span>
+              <span>Licensed by the South Carolina Board of Pharmacy, permit PY.24529PY.</span>
             </div>
           </div>
 
@@ -183,7 +183,7 @@ export function Footer() {
 
         {/* Bottom copyright line */}
         <div className="mt-12 pt-6 border-t border-[#EAE6DF] flex flex-col sm:flex-row items-center justify-between text-[13px] text-[#7C7C7C] gap-4">
-          <p>© {new Date().getFullYear()} Airo Pharmacy. All rights reserved. Licensed by the South Carolina Board of Pharmacy, permit [number].</p>
+          <p>© {new Date().getFullYear()} Airo Pharmacy. All rights reserved. Licensed by the South Carolina Board of Pharmacy, permit PY.24529PY.</p>
           <p className="text-[12px]">Prescription dispensing, clinical assessments, and medication reviews are conducted exclusively by licensed pharmacists at our Charleston location.</p>
         </div>
       </div>
