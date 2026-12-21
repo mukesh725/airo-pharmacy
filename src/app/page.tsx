@@ -863,7 +863,7 @@ export default function HomePage() {
           </div>
 
           {/* Bento Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Box 1: Metric slot 1 (Insurance accepted) */}
             <div className="rounded-[28px] bg-[#FAF7F2] p-8 border border-[#EAE6DF] flex flex-col justify-between shadow-2xs">
               <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Coverage</span>
@@ -886,7 +886,7 @@ export default function HomePage() {
                 src="/images/airo-pharmacy-storefront-entrance.jpg"
                 alt="AIRO Pharmacy Suite 215 entrance at 1027 Physicians Dr, Charleston, SC"
                 fill
-                sizes="(max-width: 768px) 100vw, 25vw"
+                sizes="(max-width: 768px) 100vw, 33vw"
                 loading="eager"
                 className="object-cover object-center"
               />
@@ -897,23 +897,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Box 3: Metric slot 2 (Google Rating) */}
-            <div className="rounded-[28px] bg-[#FAF7F2] p-8 border border-[#EAE6DF] flex flex-col justify-between shadow-2xs">
-              <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Patient Reviews</span>
-              <div className="my-6">
-                <p className="text-[44px] sm:text-[52px] font-bold text-[#1A1715] tracking-tight font-sans">
-                  [4.9] on Google
-                </p>
-                <p className="text-[14px] text-[#5A5550] mt-2 font-medium leading-relaxed">
-                  From [number] patient reviews
-                </p>
-              </div>
-              <div className="text-[12px] font-semibold text-seed-red">
-                West Ashley, Charleston
-              </div>
-            </div>
-
-            {/* Box 4: Direct Phone Care */}
+            {/* Box 3: Direct Phone Care */}
             <div className="rounded-[28px] bg-[#F2ECE4] p-8 text-[#1A1715] border border-[#E8E2D8] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
               <span className="text-[12px] font-bold uppercase tracking-wider text-seed-red">Privacy</span>
               <div className="my-6">
